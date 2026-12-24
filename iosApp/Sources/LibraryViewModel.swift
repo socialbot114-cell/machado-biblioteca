@@ -9,8 +9,12 @@ struct CharacterInfo: Codable, Hashable, Identifiable {
     let story: String
     let imageName: String?
     let workID: String
+    let role: String?
+    let traits: [String]
+    let relations: [CharacterRelation]
+    let hasSpoilers: Bool
 
-    init(id: String, name: String, work: String, summary: String, story: String, imageName: String? = nil, workID: String) {
+    init(id: String, name: String, work: String, summary: String, story: String, imageName: String? = nil, workID: String, role: String? = nil, traits: [String] = [], relations: [CharacterRelation] = [], hasSpoilers: Bool = false) {
         self.id = id
         self.name = name
         self.work = work
@@ -18,6 +22,30 @@ struct CharacterInfo: Codable, Hashable, Identifiable {
         self.story = story
         self.imageName = imageName
         self.workID = workID
+        self.role = role
+        self.traits = traits
+        self.relations = relations
+        self.hasSpoilers = hasSpoilers
+    }
+
+    // Decodificação tolerante: payloads antigos, sem os campos novos, continuam válidos.
+    init(from decoder: Decoder) throws {
+        let container = try decoder.container(keyedBy: CodingKeys.self)
+        id = try container.decode(String.self, forKey: .id)
+        name = try container.decode(String.self, forKey: .name)
+        work = try container.decode(String.self, forKey: .work)
+        summary = try container.decode(String.self, forKey: .summary)
+        story = try container.decode(String.self, forKey: .story)
+        imageName = try container.decodeIfPresent(String.self, forKey: .imageName)
+        workID = try container.decode(String.self, forKey: .workID)
+        role = try container.decodeIfPresent(String.self, forKey: .role)
+        traits = try container.decodeIfPresent([String].self, forKey: .traits) ?? []
+        relations = try container.decodeIfPresent([CharacterRelation].self, forKey: .relations) ?? []
+        hasSpoilers = try container.decodeIfPresent(Bool.self, forKey: .hasSpoilers) ?? false
+    }
+
+    private enum CodingKeys: String, CodingKey {
+        case id, name, work, summary, story, imageName, workID, role, traits, relations, hasSpoilers
     }
 }
 
@@ -84,6 +112,10 @@ final class LibraryViewModel: ObservableObject {
     @Published private(set) var works: [WorkSummary] = []
     @Published private(set) var characters: [CharacterInfo] = LibraryViewModel.defaultCharacters
     @Published private(set) var timeline: [TimelineEvent] = LibraryViewModel.defaultTimeline
+    @Published private(set) var guides: [String: WorkGuide] = [:]
+    @Published private(set) var readingPaths: [ReadingPath] = []
+    @Published private(set) var places: [WorldPlace] = []
+    @Published private(set) var themes: [WorldTheme] = []
     @Published private(set) var searchResults: [SearchHit] = []
     @Published private(set) var loadError: String?
     @Published var searchQuery = ""
@@ -112,6 +144,17 @@ final class LibraryViewModel: ObservableObject {
         } catch {
             loadError = error.localizedDescription
         }
+        let universe = UniverseContent.load()
+        if !universe.characters.isEmpty { characters = universe.characters }
+        if !universe.timeline.isEmpty { timeline = universe.timeline }
+        var guideMap: [String: WorkGuide] = [:]
+        for guide in universe.guides where guideMap[guide.workID] == nil {
+            guideMap[guide.workID] = guide
+        }
+        guides = guideMap
+        readingPaths = universe.readingPaths
+        places = universe.places
+        themes = universe.themes
     }
 
     deinit { searchTask?.cancel() }

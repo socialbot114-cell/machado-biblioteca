@@ -1,0 +1,1181 @@
+[
+  {
+    "id": "cartomante",
+    "name": "A Cartomante",
+    "workID": "cartomante",
+    "work": "A Cartomante",
+    "role": "Vidente que lê as cartas",
+    "summary": "Consultada por Rita e por Camilo, a cartomante promete tranquilidade a quem a procura, com palavras de aparente certeza.",
+    "story": "Mulher de cerca de quarenta anos, morena e magra, atende num sótão de escada escura, com um ar enigmático. Recebe de Camilo uma nota bem acima do preço habitual e lhe oferece garantias que o deixam convencido, mesmo sendo ele um cético por natureza. O conto mostra como uma palavra de certeza pode pesar mais que a razão, até um desfecho que nenhuma carta anunciou.",
+    "traits": [
+      "enigmática",
+      "astuta",
+      "interesseira"
+    ],
+    "relations": [
+      {
+        "characterID": "rita",
+        "label": "consultada por Rita"
+      },
+      {
+        "characterID": "camilo",
+        "label": "consultada por Camilo"
+      }
+    ],
+    "hasSpoilers": true,
+    "imageName": null
+  },
+  {
+    "id": "rita",
+    "name": "Rita",
+    "workID": "cartomante",
+    "work": "A Cartomante",
+    "role": "Esposa de Vilela e amante de Camilo",
+    "summary": "Mulher de olhar insistente, casada com um advogado, vive um romance com o amigo do marido e se deixa dominar pelo medo de ser descoberta.",
+    "story": "Rita se aproxima de Camilo com a segurança de quem sabe o que deseja, enquanto mantém a aparência de esposa tranquila. Quando surgem as cartas anônimas e o amante se afasta, ela corre à cartomante em busca de alívio. Seu medo se mistura à paixão até um desfecho trágico, que encerra o triângulo.",
+    "traits": [
+      "sedutora",
+      "medrosa",
+      "supersticiosa"
+    ],
+    "relations": [
+      {
+        "characterID": "camilo",
+        "label": "amante"
+      },
+      {
+        "characterID": "vilela",
+        "label": "marido"
+      }
+    ],
+    "hasSpoilers": true,
+    "imageName": null
+  },
+  {
+    "id": "camilo",
+    "name": "Camilo",
+    "workID": "cartomante",
+    "work": "A Cartomante",
+    "role": "Amigo de Vilela e amante de Rita",
+    "summary": "Funcionário público e amigo de infância de Vilela, Camilo se vê preso numa paixão que o deixa dividido entre o desejo e o medo.",
+    "story": "Descrito como um rapaz ingênuo, ele zomba das crenças de Rita e diz não acreditar em nada, até que a sorte passa a lhe parecer um sinal. Depois das cartas anônimas, afasta-se da casa do amigo por medo de ser descoberto. Ao receber um bilhete urgente de Vilela, passa antes pela cartomante, que lhe devolve a confiança, e chega à casa do amigo para um desfecho sangrento.",
+    "traits": [
+      "cético",
+      "ingênuo",
+      "medroso"
+    ],
+    "relations": [
+      {
+        "characterID": "rita",
+        "label": "amante"
+      },
+      {
+        "characterID": "vilela",
+        "label": "amigo de infância"
+      },
+      {
+        "characterID": "cartomante",
+        "label": "consulta a cartomante"
+      }
+    ],
+    "hasSpoilers": true,
+    "imageName": null
+  },
+  {
+    "id": "vilela",
+    "name": "Vilela",
+    "workID": "cartomante",
+    "work": "A Cartomante",
+    "role": "Advogado e marido de Rita",
+    "summary": "Ex-magistrado que virou advogado no Rio, Vilela é um homem sério e confiável, que acolhe o amigo com generosidade.",
+    "story": "Ele abandona a magistratura para abrir banca no Rio e ajuda Camilo nas dificuldades, inclusive no enterro da mãe do amigo. Aos poucos, o silêncio e as ausências de Camilo o deixam desconfiado. Quando percebe o que se passa, reage com a violência que encerra o conto.",
+    "traits": [
+      "sério",
+      "generoso",
+      "desconfiado"
+    ],
+    "relations": [
+      {
+        "characterID": "rita",
+        "label": "esposa"
+      },
+      {
+        "characterID": "camilo",
+        "label": "amigo de infância"
+      }
+    ],
+    "hasSpoilers": true,
+    "imageName": null
+  },
+  {
+    "id": "jacobina",
+    "name": "Jacobina",
+    "workID": "espelho",
+    "work": "O Espelho",
+    "role": "Alferes que narra a teoria das duas almas",
+    "summary": "Num serão de amigos, um homem de meia-idade conta um caso da juventude para defender a ideia de que a alma pode existir fora da pessoa.",
+    "story": "Aos vinte e cinco anos, recebe o posto de alferes da Guarda Nacional, e a família e a tia Marcolina passam a tratá-lo só pela patente. Aos poucos, a convivência com as mesuras apaga o homem, e a farda passa a ser a sua única identidade. Quando os escravos fogem e a casa fica vazia, ele só volta a se sentir existente ao vestir a farda diante do espelho.",
+    "traits": [
+      "casmurro",
+      "vaidoso",
+      "introspectivo"
+    ],
+    "relations": [],
+    "hasSpoilers": true,
+    "imageName": null
+  },
+  {
+    "id": "candido-neves",
+    "name": "Cândido Neves",
+    "workID": "pai-contra-mae",
+    "work": "Pai contra mãe",
+    "role": "Caçador de escravos fugidos e marido de Clara",
+    "summary": "Homem sem ofício fixo, sempre às voltas com a pobreza, Cândido Neves encontra na captura de fugitivos uma forma de sustento.",
+    "story": "Ele troca de emprego várias vezes e, ao se tornar caçador de escravos fugidos, passa a viver de recompensas e de força física. Quando os lucros caem e as dívidas se acumulam, persegue a mulher cujo anúncio oferecia a maior recompensa e a captura pela rua. O conto expõe a crueldade da escravidão e o desespero de um pai que tenta sustentar a família.",
+    "traits": [
+      "inquieto",
+      "orgulhoso",
+      "afetuoso"
+    ],
+    "relations": [
+      {
+        "characterID": "clara",
+        "label": "esposa"
+      },
+      {
+        "characterID": "arminda",
+        "label": "captura Arminda"
+      }
+    ],
+    "hasSpoilers": true,
+    "imageName": null
+  },
+  {
+    "id": "arminda",
+    "name": "Arminda",
+    "workID": "pai-contra-mae",
+    "work": "Pai contra mãe",
+    "role": "Escravizada fugida e grávida",
+    "summary": "Mulher escravizada que foge e tenta escapar da captura, mesmo estando grávida.",
+    "story": "Anunciada nos jornais como fugida, é reconhecida na rua por um caçador que a agarra com uma corda. Ela suplica pela liberdade, alegando a gravidez e pedindo que o captor pense no filho que ele mesmo tem, mas é levada à força. O conto termina com a perda do bebê, que nasce sem vida em meio ao desespero da escravizada.",
+    "traits": [
+      "resistente",
+      "desesperada",
+      "corajosa"
+    ],
+    "relations": [
+      {
+        "characterID": "candido-neves",
+        "label": "capturada por ele"
+      }
+    ],
+    "hasSpoilers": true,
+    "imageName": null
+  },
+  {
+    "id": "clara",
+    "name": "Clara",
+    "workID": "pai-contra-mae",
+    "work": "Pai contra mãe",
+    "role": "Esposa de Cândido Neves e costureira",
+    "summary": "Órfã criada pela tia, Clara costura para ajudar em casa e vive um casamento marcado pelo afeto e pela pobreza.",
+    "story": "Ela se apaixona por Cândido Neves num baile e casa-se com ele onze meses depois. Mesmo sem recursos, o casal ri de tudo e sonha com um filho. Quando a gravidez chega, a angústia de não ter como sustentar a criança passa a pesar sobre a família.",
+    "traits": [
+      "afetuosa",
+      "bem-humorada",
+      "esperançosa"
+    ],
+    "relations": [
+      {
+        "characterID": "candido-neves",
+        "label": "marido"
+      }
+    ],
+    "hasSpoilers": true,
+    "imageName": null
+  },
+  {
+    "id": "pai-medalhao",
+    "name": "O Pai",
+    "workID": "teoria-medalhao",
+    "work": "Teoria do Medalhão",
+    "role": "Pai que ensina ao filho a arte do medalhão",
+    "summary": "No dia em que o filho completa vinte e um anos, um pai lhe oferece um manual irônico sobre como conquistar prestígio sem ter ideias próprias.",
+    "story": "Com ar de conselheiro experiente, apresenta a carreira de medalhão como a mais útil para um jovem de boa família. Entre sugestões sobre política, imprensa e vida social, recomenda evitar ideias próprias, usar termos científicos da moda e preferir a chalaça à ironia. A conversa, que se estende até a meia-noite, funciona como sátira ao conformismo social.",
+    "traits": [
+      "irônico",
+      "cínico",
+      "eloquente"
+    ],
+    "relations": [
+      {
+        "characterID": "janjao",
+        "label": "filho"
+      }
+    ],
+    "hasSpoilers": true,
+    "imageName": null
+  },
+  {
+    "id": "janjao",
+    "name": "Janjão",
+    "workID": "teoria-medalhao",
+    "work": "Teoria do Medalhão",
+    "role": "Filho que recebe a lição do pai",
+    "summary": "Jovem de vinte e um anos, às portas da vida pública, ouve do pai um conjunto de conselhos sobre como ganhar prestígio.",
+    "story": "Responde com cortesia, pergunta sobre as carreiras possíveis e confessa que a lição é difícil de seguir. Não contesta o pai, mas também não demonstra entusiasmo pelo que ouve. Ao fim da conversa, fica com a tarefa de meditar sobre as lições recebidas.",
+    "traits": [
+      "atento",
+      "educado",
+      "questionador"
+    ],
+    "relations": [
+      {
+        "characterID": "pai-medalhao",
+        "label": "pai"
+      }
+    ],
+    "hasSpoilers": true,
+    "imageName": null
+  },
+  {
+    "id": "fortunato",
+    "name": "Fortunato",
+    "workID": "causa-secreta",
+    "work": "A Causa Secreta",
+    "role": "Capitalista de temperamento cruel",
+    "summary": "Capitalista de temperamento frio, Fortunato alimenta um prazer secreto e perturbador que intriga o amigo médico.",
+    "story": "Depois de ferido numa briga na rua, recebe os cuidados de Garcia e se torna seu amigo. Casa-se com Maria Luísa, mulher de saúde frágil, e pratica experiências cruéis com animais que revelam um caráter que o amigo passa a estudar. Durante a doença da esposa, não poupa esforços médicos, mas parece saborear a agonia dela sem demonstrar piedade.",
+    "traits": [
+      "frio",
+      "cruel",
+      "egoísta"
+    ],
+    "relations": [
+      {
+        "characterID": "garcia",
+        "label": "amigo"
+      },
+      {
+        "characterID": "maria-luisa",
+        "label": "esposa"
+      }
+    ],
+    "hasSpoilers": true,
+    "imageName": null
+  },
+  {
+    "id": "garcia",
+    "name": "Garcia",
+    "workID": "causa-secreta",
+    "work": "A Causa Secreta",
+    "role": "Médico amigo de Fortunato",
+    "summary": "Recém-formado em medicina, Garcia se interessa pelo caráter do homem que socorreu e frequenta a casa dele com a curiosidade de quem analisa pessoas.",
+    "story": "Tem o gosto de decifrar os caracteres e observa Fortunato com a atenção de quem estuda um caso raro. Torna-se íntimo da família e acompanha de perto a saúde de Maria Luísa, que o comove pela solidão. Quando ela morre, o médico deixa transparecer um amor que guardara em silêncio.",
+    "traits": [
+      "analítico",
+      "curioso",
+      "discreto"
+    ],
+    "relations": [
+      {
+        "characterID": "fortunato",
+        "label": "amigo"
+      },
+      {
+        "characterID": "maria-luisa",
+        "label": "amor silencioso"
+      }
+    ],
+    "hasSpoilers": true,
+    "imageName": null
+  },
+  {
+    "id": "maria-luisa",
+    "name": "Maria Luísa",
+    "workID": "causa-secreta",
+    "work": "A Causa Secreta",
+    "role": "Esposa de Fortunato",
+    "summary": "Esposa de Fortunato, é uma mulher delicada e de saúde frágil, que vive uma solidão silenciosa dentro do próprio casamento.",
+    "story": "Sensível ao sofrimento dos animais, agradece ao médico quando ele consegue fazer o marido deixar de torturá-los. Uma tosse persistente se revela tísica, e a doença avança até a morte, observada de perto pelo marido e pelo médico. O médico é o primeiro a perceber que ela pode estar doente e passa a observá-la com atenção.",
+    "traits": [
+      "sensível",
+      "delicada",
+      "solitária"
+    ],
+    "relations": [
+      {
+        "characterID": "fortunato",
+        "label": "marido"
+      },
+      {
+        "characterID": "garcia",
+        "label": "médico e amigo da casa"
+      }
+    ],
+    "hasSpoilers": true,
+    "imageName": null
+  },
+  {
+    "id": "pestana",
+    "name": "Pestana",
+    "workID": "homem-celebre",
+    "work": "Um Homem Célebre",
+    "role": "Compositor de polcas",
+    "summary": "Compositor talentoso e ambicioso, Pestana sonha com obras de alto valor, mas é conhecido apenas pelas polcas populares que escreve.",
+    "story": "Em um sarau, é reconhecido como autor de uma polca de sucesso e precisa tocá-la para os convidados. Busca em vão uma obra mais elevada, enquanto as polcas chegam com facilidade e fazem sua fama. Depois de casar-se com uma viúva e perdê-la, planeja um réquiem que nunca termina, volta às polcas por necessidade e morre sem concluir o projeto de sua vida.",
+    "traits": [
+      "talentoso",
+      "ambicioso",
+      "melancólico"
+    ],
+    "relations": [
+      {
+        "characterID": "maria-pestana",
+        "label": "esposa"
+      }
+    ],
+    "hasSpoilers": true,
+    "imageName": null
+  },
+  {
+    "id": "maria-pestana",
+    "name": "Maria",
+    "workID": "homem-celebre",
+    "work": "Um Homem Célebre",
+    "role": "Esposa de Pestana",
+    "summary": "Viúva que se casa com Pestana e inspira uma composição feita em sua homenagem.",
+    "story": "Pestana compõe um noturno para comemorar o casamento e pensa em dar-lhe o nome de uma oração. Ela adoece com tosse constante e morre, e a perda faz o marido querer abandonar a música. Ao tocar uma peça de Chopin, revela ao marido que a ideia do noturno já existia.",
+    "traits": [
+      "musical",
+      "frágil",
+      "afetuosa"
+    ],
+    "relations": [
+      {
+        "characterID": "pestana",
+        "label": "marido"
+      }
+    ],
+    "hasSpoilers": true,
+    "imageName": null
+  },
+  {
+    "id": "inacio",
+    "name": "Inácio",
+    "workID": "uns-bracos",
+    "work": "Uns Braços",
+    "role": "Rapaz de quinze anos na casa de Borges",
+    "summary": "Rapaz de quinze anos que vive na casa do solicitador Borges, Inácio se encanta com D. Severina e vive uma paixão silenciosa.",
+    "story": "Ajuda no escritório e recebe com frequência as broncas de Borges, sempre tímido e envergonhado. Aos poucos, passa a notar os braços de D. Severina e a sentir uma atração que o perturba noite e dia. Quando a mulher muda de atitude, o rapaz não entende o motivo e guarda a lembrança como um sonho.",
+    "traits": [
+      "tímido",
+      "sonhador",
+      "inexperiente"
+    ],
+    "relations": [
+      {
+        "characterID": "d-severina",
+        "label": "alvo de sua admiração"
+      },
+      {
+        "characterID": "borges",
+        "label": "sob as ordens do solicitador"
+      }
+    ],
+    "hasSpoilers": true,
+    "imageName": null
+  },
+  {
+    "id": "d-severina",
+    "name": "D. Severina",
+    "workID": "uns-bracos",
+    "work": "Uns Braços",
+    "role": "Companheira de Borges",
+    "summary": "Mulher que vive com o solicitador Borges e desperta a atenção de um rapaz da casa com a sua presença.",
+    "story": "Usa vestidos de mangas curtas, que deixam os braços à mostra e fazem o rapaz perder a compostura. Passa a tratar Inácio com carinho e atenção, criando uma ambiguidade que parece controlar. Quando percebe que o jovem a observa demais, muda de postura e o afasta, sem explicação clara.",
+    "traits": [
+      "ambígua",
+      "cautelosa",
+      "carinhosa"
+    ],
+    "relations": [
+      {
+        "characterID": "borges",
+        "label": "companheiro"
+      },
+      {
+        "characterID": "inacio",
+        "label": "atrai o rapaz"
+      }
+    ],
+    "hasSpoilers": true,
+    "imageName": null
+  },
+  {
+    "id": "borges",
+    "name": "Borges",
+    "workID": "uns-bracos",
+    "work": "Uns Braços",
+    "role": "Solicitador e companheiro de D. Severina",
+    "summary": "Solicitador de temperamento áspero, que trata o rapaz da casa com gritos e ameaças constantes.",
+    "story": "Desconta no jovem a sua impaciência, chama-o de estúpido e ameaça contar tudo ao pai dele. Vive com D. Severina havia anos e exige atenção aos menores detalhes da rotina. Apesar da grosseria, é mais grosseiro do que mau, e sua presença forma o pano de fundo da atração entre os dois.",
+    "traits": [
+      "grosseiro",
+      "autoritário",
+      "impaciente"
+    ],
+    "relations": [
+      {
+        "characterID": "d-severina",
+        "label": "companheira"
+      },
+      {
+        "characterID": "inacio",
+        "label": "dá ordens ao rapaz"
+      }
+    ],
+    "hasSpoilers": true,
+    "imageName": null
+  },
+  {
+    "id": "diabo",
+    "name": "O Diabo",
+    "workID": "igreja-do-diabo",
+    "work": "A Igreja do Diabo",
+    "role": "Diabo que funda uma igreja",
+    "summary": "Cansado do papel tradicional de tentador, o Diabo decide fundar uma igreja para corromper o mundo por meios brandos.",
+    "story": "Depois de desafiar Deus no céu, desce à terra com hábito de monge e prega uma doutrina que reabilita os vícios antes condenados. A multidão acorre, e o Diabo passa a definir cada preceito, até que o sucesso o surpreende e o leva a observar a corrupção com atenção. O conto termina com uma reflexão irônica sobre a contradição humana, que escapa até ao plano do Demônio.",
+    "traits": [
+      "astuto",
+      "orgulhoso",
+      "sarcástico"
+    ],
+    "relations": [],
+    "hasSpoilers": true,
+    "imageName": null
+  },
+  {
+    "id": "procopio",
+    "name": "Procópio",
+    "workID": "enfermeiro",
+    "work": "O Enfermeiro",
+    "role": "Enfermeiro narrador",
+    "summary": "Enfermeiro contratado para cuidar de um coronel difícil, escreve anos depois, em forma de confissão, o que viveu numa vila do interior.",
+    "story": "Aceita o trabalho por um bom ordenado, mesmo sabendo que o coronel já destratara outros enfermeiros. Com o passar dos dias, a convivência se torna insuportável, e numa noite de crise o doente morre enquanto Procópio lê um romance ao lado da cama. Herdeiro universal do coronel, guarda o segredo por anos e deixa as memórias para publicação depois da própria morte.",
+    "traits": [
+      "ambíguo",
+      "pragmático",
+      "atormentado"
+    ],
+    "relations": [
+      {
+        "characterID": "coronel-felisberto",
+        "label": "paciente e antigo patrão"
+      }
+    ],
+    "hasSpoilers": true,
+    "imageName": null
+  },
+  {
+    "id": "coronel-felisberto",
+    "name": "Coronel Felisberto",
+    "workID": "enfermeiro",
+    "work": "O Enfermeiro",
+    "role": "Paciente tirânico",
+    "summary": "Coronel de temperamento insuportável, que gasta enfermeiros com a mesma rapidez que gasta remédios.",
+    "story": "Quebra a cara de dois enfermeiros e alterna crises de raiva com breves momentos de brandura. Ao contratar Procópio, propõe chamá-lo apenas pelo primeiro nome, por achar estranho o nome completo. Em seus últimos dias, faz testamento e deixa toda a herança ao próprio enfermeiro.",
+    "traits": [
+      "tirânico",
+      "irritável",
+      "malicioso"
+    ],
+    "relations": [
+      {
+        "characterID": "procopio",
+        "label": "enfermeiro"
+      }
+    ],
+    "hasSpoilers": true,
+    "imageName": null
+  },
+  {
+    "id": "conego-matias",
+    "name": "Cônego Matias",
+    "workID": "conego",
+    "work": "O Cônego",
+    "role": "Pregador que escreve um sermão",
+    "summary": "Cônego e pregador, Matias prepara um sermão para uma festa e se vê envolvido, sem perceber, num jogo de palavras que ganham vida.",
+    "story": "Matias trabalha no texto com o cuidado de um homem que vive entre livros, mas a inspiração chega por um caminho inesperado. Enquanto escreve, percebe que dois personagens, Sílvio e Sílvia, se procuram em sua mente, atravessando lembranças e doutrinas. Quando se encontram, o cônego vê o par entrar no sermão e completar a frase que buscava.",
+    "traits": [
+      "erudito",
+      "meticuloso",
+      "distraído"
+    ],
+    "relations": [
+      {
+        "characterID": "silvio",
+        "label": "par que se procura"
+      },
+      {
+        "characterID": "silvia",
+        "label": "par que se procura"
+      }
+    ],
+    "hasSpoilers": true,
+    "imageName": null
+  },
+  {
+    "id": "silvio",
+    "name": "Sílvio",
+    "workID": "conego",
+    "work": "O Cônego",
+    "role": "Par que procura Sílvia na mente do cônego",
+    "summary": "Personagem que, enquanto o sermão é escrito, percorre a mente do cônego em busca da companheira.",
+    "story": "Atravessa as camadas de teologia, liturgia e lembranças de seminário, à procura de Sílvia. Quando a encontra, os dois se unem e passam para o sermão que o cônego escreve. A busca mostra como a escrita nasce de associações inesperadas.",
+    "traits": [
+      "apaixonado",
+      "ansioso",
+      "persistente"
+    ],
+    "relations": [
+      {
+        "characterID": "silvia",
+        "label": "par"
+      }
+    ],
+    "hasSpoilers": true,
+    "imageName": null
+  },
+  {
+    "id": "silvia",
+    "name": "Sílvia",
+    "workID": "conego",
+    "work": "O Cônego",
+    "role": "Par que se deixa encontrar por Sílvio",
+    "summary": "Personagem que, enquanto o cônego escreve, se deixa encontrar por Sílvio entre ideias e lembranças.",
+    "story": "Percorre com Sílvio as profundezas da mente do cônego, onde há ruínas, embriões de ideias e reminiscências. Entre cantos e frases alegres, os dois se encontram e se entrelaçam, e a união passa para o sermão. Ao final, ela segue ao lado do companheiro na pregação que será feita.",
+    "traits": [
+      "ansiosa",
+      "persistente",
+      "romântica"
+    ],
+    "relations": [
+      {
+        "characterID": "silvio",
+        "label": "par"
+      }
+    ],
+    "hasSpoilers": true,
+    "imageName": null
+  },
+  {
+    "id": "joao-batista",
+    "name": "João Batista",
+    "workID": "entre-santos",
+    "work": "Entre Santos",
+    "role": "Santo que conversa com Francisco de Sales",
+    "summary": "Um dos santos que, à noite, conversam dentro de uma igreja sobre as orações dos fiéis e as vaidades humanas.",
+    "story": "Ao lado de Francisco de Sales, comenta as súplicas e os fatos do dia, observando que nem toda fé é sincera. Confessa que começa a descrer dos homens, o que provoca a réplica serena do colega. A cena é testemunhada por um padre que trabalha na igreja, enquanto os santos se deixam levar pela curiosidade humana.",
+    "traits": [
+      "descrente",
+      "crítico",
+      "atento"
+    ],
+    "relations": [
+      {
+        "characterID": "francisco-de-sales",
+        "label": "colega de conversa"
+      }
+    ],
+    "hasSpoilers": true,
+    "imageName": null
+  },
+  {
+    "id": "francisco-de-sales",
+    "name": "Francisco de Sales",
+    "workID": "entre-santos",
+    "work": "Entre Santos",
+    "role": "Santo bispo que contrapõe João Batista",
+    "summary": "Santo bispo que, numa conversa noturna, procura convencer o colega de que os homens merecem mais esperança do que descrença.",
+    "story": "Responde ao colega com serenidade e lembra que ele exagera, contando um caso que lhe arrancou um sorriso. Para ele, mesmo uma alma ferida pelo mal pode ser salva pela graça divina. Ao lado de João Batista, participa do balanço das orações do dia sem perder a calma.",
+    "traits": [
+      "esperançoso",
+      "ponderado",
+      "bondoso"
+    ],
+    "relations": [
+      {
+        "characterID": "joao-batista",
+        "label": "colega de conversa"
+      }
+    ],
+    "hasSpoilers": true,
+    "imageName": null
+  },
+  {
+    "id": "jeremias",
+    "name": "Dr. Jeremias Halma",
+    "workID": "o-lapso",
+    "work": "O Lapso",
+    "role": "Médico que trata um devedor",
+    "summary": "No Rio de 1768, um médico afirma ter descoberto uma estranha doença da memória num devedor que não consegue se lembrar de pagar.",
+    "story": "Visita o paciente com assiduidade e apresenta um remédio que, segundo ele, é miraculoso. Os credores, que antes cobravam o devedor, passam a considerar o médico um benfeitor, e as dívidas são pagas. O conto faz do médico o centro de uma sátira sobre a credulidade e o interesse de todos.",
+    "traits": [
+      "hábil",
+      "solícito",
+      "astuto"
+    ],
+    "relations": [
+      {
+        "characterID": "thome",
+        "label": "médico do devedor"
+      }
+    ],
+    "hasSpoilers": true,
+    "imageName": null
+  },
+  {
+    "id": "thome",
+    "name": "Thomé Gonçalves",
+    "workID": "o-lapso",
+    "work": "O Lapso",
+    "role": "Devedor de hábitos pacatos",
+    "summary": "Devedor pacato e distraído, que caminha pelas ruas do Rio sem se preocupar com as contas que deve.",
+    "story": "Em uma procissão, cruza com credores que comentam suas dívidas, mas ele segue tranquilo, como um homem que não faz mal a ninguém. Quando o médico declara que ele perdeu a noção de pagar, passa a ser acompanhado de perto pelo amigo doutor. Ao final, as dívidas são pagas, e a fama do médico cresce à custa de sua suposta doença.",
+    "traits": [
+      "pacato",
+      "distraído",
+      "ingênuo"
+    ],
+    "relations": [
+      {
+        "characterID": "jeremias",
+        "label": "médico"
+      }
+    ],
+    "hasSpoilers": true,
+    "imageName": null
+  },
+  {
+    "id": "dona-benedita",
+    "name": "Dona Benedita",
+    "workID": "dona-benedita",
+    "work": "Dona Benedita",
+    "role": "Senhora da alta sociedade, esposa de um desembargador ausente",
+    "summary": "Senhora da alta sociedade, esposa de um desembargador que vive longe, Dona Benedita se vê cercada de convites e planos de casamento.",
+    "story": "Anfitriã de jantares concorridos e leitora apaixonada de romances, envolve-se no projeto de casar a filha com Leandrinho. Ao longo do conto, oscila entre a lealdade ao marido ausente e a vontade de voltar à vida social. Uma aparição de uma fada, chamada Veleidade, a obriga a encarar a dúvida que a acompanhava.",
+    "traits": [
+      "romântica",
+      "indecisa",
+      "sociável"
+    ],
+    "relations": [
+      {
+        "characterID": "eulalia-benedita",
+        "label": "filha"
+      },
+      {
+        "characterID": "leandrinho",
+        "label": "pretendente da filha"
+      },
+      {
+        "characterID": "conego-roxo",
+        "label": "amigo da casa"
+      }
+    ],
+    "hasSpoilers": true,
+    "imageName": null
+  },
+  {
+    "id": "eulalia-benedita",
+    "name": "Eulália",
+    "workID": "dona-benedita",
+    "work": "Dona Benedita",
+    "role": "Filha de Dona Benedita",
+    "summary": "Moça resoluta, filha de Dona Benedita, que é cortejada e de início recusa a ideia de casamento.",
+    "story": "Ao ser apresentada ao cônego e ao pretendente, declara que não quer casar, mas acaba cedendo ao gosto da mãe e ao pedido do rapaz. Demonstra sensibilidade musical e, com o tempo, mostra-se dócil e atenciosa com o noivo. O casamento se realiza com festa e encerra o arco dessa moça no conto.",
+    "traits": [
+      "resoluta",
+      "dócil",
+      "musical"
+    ],
+    "relations": [
+      {
+        "characterID": "dona-benedita",
+        "label": "mãe"
+      },
+      {
+        "characterID": "leandrinho",
+        "label": "noivo"
+      }
+    ],
+    "hasSpoilers": true,
+    "imageName": null
+  },
+  {
+    "id": "leandrinho",
+    "name": "Leandrinho",
+    "workID": "dona-benedita",
+    "work": "Dona Benedita",
+    "role": "Bacharel e pretendente de Eulália",
+    "summary": "Bacharel de vinte e dois anos, bem-educado e gentil, é o pretendente apontado para casar com Eulália.",
+    "story": "Num jantar, faz um brinde ao marido ausente de Dona Benedita, o que a abala e o deixa consternado. Com paciência e educação, conquista a simpatia de Eulália e pede-a em casamento. A união acontece pouco depois, com festa, e a família passa a conviver com o novo genro.",
+    "traits": [
+      "educado",
+      "impulsivo",
+      "atencioso"
+    ],
+    "relations": [
+      {
+        "characterID": "eulalia-benedita",
+        "label": "noivo"
+      },
+      {
+        "characterID": "dona-benedita",
+        "label": "pretende a filha dela"
+      }
+    ],
+    "hasSpoilers": true,
+    "imageName": null
+  },
+  {
+    "id": "conego-roxo",
+    "name": "Cônego Roxo",
+    "workID": "dona-benedita",
+    "work": "Dona Benedita",
+    "role": "Amigo da casa e casamenteiro",
+    "summary": "Velho amigo da família de Dona Benedita, o cônego se empenha em arranjar um bom casamento para Eulália.",
+    "story": "Frequenta a casa com familiaridade e considera Leandrinho o melhor partido possível para a moça. Insiste no projeto mesmo diante da recusa inicial de Eulália e, ao fim, vê o casamento se realizar. Tem por ela uma afeição quase paterna, que o leva a tomar a peito o casamento da moça.",
+    "traits": [
+      "zeloso",
+      "insistente",
+      "bem-intencionado"
+    ],
+    "relations": [
+      {
+        "characterID": "dona-benedita",
+        "label": "amigo da família"
+      },
+      {
+        "characterID": "eulalia-benedita",
+        "label": "quer casá-la"
+      }
+    ],
+    "hasSpoilers": true,
+    "imageName": null
+  },
+  {
+    "id": "romao-pires",
+    "name": "Mestre Romão Pires",
+    "workID": "cantiga-de-esponsais",
+    "work": "Cantiga de Esponsais",
+    "role": "Mestre de música da igreja",
+    "summary": "Mestre de música querido pelos colegas, passa noites tentando compor uma peça que nunca consegue concluir.",
+    "story": "Com cerca de sessenta anos, é respeitado como músico e rege as missas com desenvoltura. Ao cravo, busca em vão a nota que o inspire e acaba rasgando o papel escrito. Enquanto observa um casal de recém-casados pela janela, ouve a jovem cantarolar, sem saber, a frase musical que ele procurava havia anos.",
+    "traits": [
+      "talentoso",
+      "bondoso",
+      "frustrado"
+    ],
+    "relations": [],
+    "hasSpoilers": true,
+    "imageName": null
+  },
+  {
+    "id": "bacamarte",
+    "name": "Simão Bacamarte",
+    "workID": "alienista",
+    "work": "O Alienista",
+    "role": "Médico que funda a Casa Verde em Itaguaí",
+    "summary": "Em Itaguaí, o médico Simão Bacamarte funda um hospício para estudar a loucura e faz da ciência uma forma de poder.",
+    "story": "Casa-se aos quarenta anos com D. Evarista e, sem filhos, dedica-se a estudar a mente humana e a classificar os moradores da vila. A Casa Verde cresce até parecer uma povoação, e sua teoria se torna autoridade absoluta. Após a revolta liderada pelo barbeiro Porfírio, Bacamarte se interna na própria Casa Verde e morre dezessete meses depois.",
+    "traits": [
+      "obstinado",
+      "racional",
+      "vaidoso"
+    ],
+    "relations": [
+      {
+        "characterID": "dona-evarista",
+        "label": "esposa"
+      },
+      {
+        "characterID": "crispim-soares",
+        "label": "amigo boticário"
+      },
+      {
+        "characterID": "porfirio",
+        "label": "adversário na revolta"
+      },
+      {
+        "characterID": "padre-lopes",
+        "label": "vigário conhecido"
+      }
+    ],
+    "hasSpoilers": true,
+    "imageName": null
+  },
+  {
+    "id": "dona-evarista",
+    "name": "Dona Evarista",
+    "workID": "alienista",
+    "work": "O Alienista",
+    "role": "Esposa de Bacamarte",
+    "summary": "Viúva de um juiz de fora, Dona Evarista casa-se com o médico Bacamarte e sonha em conhecer o Rio de Janeiro.",
+    "story": "Deseja conhecer a Corte e pede ao marido que a leve, mas ele se dedica aos estudos e recusa a viagem. Ela decide não ir sozinha, mantendo-se resignada à vontade do marido. Ao fim do conto, em vão tenta convencê-lo a deixar a Casa Verde, enquanto ele se recolhe para estudar a si mesmo.",
+    "traits": [
+      "desejosa de viajar",
+      "resignada",
+      "afetuosa"
+    ],
+    "relations": [
+      {
+        "characterID": "bacamarte",
+        "label": "marido"
+      }
+    ],
+    "hasSpoilers": true,
+    "imageName": null
+  },
+  {
+    "id": "crispim-soares",
+    "name": "Crispim Soares",
+    "workID": "alienista",
+    "work": "O Alienista",
+    "role": "Boticário e amigo de Bacamarte",
+    "summary": "Boticário da vila e amigo próximo de Bacamarte, Crispim frequenta a mesa do médico e acompanha de perto seus planos.",
+    "story": "Participa das conversas do alienista e é um dos primeiros a ouvir suas confidências. Quando a Casa Verde começa a funcionar, Bacamarte aceita a indicação de dois sobrinhos do boticário para a administração. Essa proximidade liga Crispim ao projeto da Casa Verde, que se torna motivo de discórdia em Itaguaí.",
+    "traits": [
+      "sociável",
+      "prestativo",
+      "bem relacionado"
+    ],
+    "relations": [
+      {
+        "characterID": "bacamarte",
+        "label": "amigo e comensal"
+      }
+    ],
+    "hasSpoilers": true,
+    "imageName": null
+  },
+  {
+    "id": "porfirio",
+    "name": "Porfírio Caetano das Neves",
+    "workID": "alienista",
+    "work": "O Alienista",
+    "role": "Barbeiro que lidera uma revolta",
+    "summary": "Barbeiro de Itaguaí, Porfírio se torna o líder de um movimento popular contra o alienista e as internações da Casa Verde.",
+    "story": "Indignado com a situação, espalha sua opinião na loja de barbeiro e reúne seguidores pelas ruas. Após a vitória do movimento, aceita governar a vila em nome do rei, ciente dos espinhos do cargo. Quando o vice-rei restabelece a ordem, Bacamarte exige sua entrega, e Porfírio ainda é procurado depois para um novo movimento.",
+    "traits": [
+      "combativo",
+      "carismático",
+      "ambicioso"
+    ],
+    "relations": [
+      {
+        "characterID": "bacamarte",
+        "label": "adversário na revolta"
+      }
+    ],
+    "hasSpoilers": true,
+    "imageName": null
+  },
+  {
+    "id": "padre-lopes",
+    "name": "Padre Lopes",
+    "workID": "alienista",
+    "work": "O Alienista",
+    "role": "Vigário de Itaguaí",
+    "summary": "Vigário da vila, Padre Lopes é um homem bem-intencionado que se surpreende com o número de internados na Casa Verde.",
+    "story": "Aconselha Dona Evarista a convencer o marido a viajar ao Rio, por achar que o excesso de estudo faz mal. Mais tarde, acompanha o crescimento da Casa Verde e confessa que não imaginava tantos casos de loucura. Sua perplexidade reflete a de muitos moradores da vila.",
+    "traits": [
+      "bem-intencionado",
+      "pacato",
+      "observador"
+    ],
+    "relations": [
+      {
+        "characterID": "bacamarte",
+        "label": "vigário e conhecido"
+      },
+      {
+        "characterID": "dona-evarista",
+        "label": "aconselha a esposa"
+      }
+    ],
+    "hasSpoilers": true,
+    "imageName": null
+  },
+  {
+    "id": "deolindo",
+    "name": "Deolindo Venta-Grande",
+    "workID": "noite-de-almirante",
+    "work": "Noite de Almirante",
+    "role": "Marinheiro apaixonado por Genoveva",
+    "summary": "Marinheiro conhecido pela alcunha de Venta-Grande, Deolindo espera com ansiedade a noite que vai passar com Genoveva.",
+    "story": "Leva à namorada um par de brincos como presente, esperando que a noite seja memorável. Ao chegar, percebe que Genoveva se distrai com a amiga e com os brincos, e sai da casa cabisbaixo. Diz que vai se matar, o que Genoveva minimiza; no dia seguinte, esconde a decepção e responde com sorriso satisfeito aos colegas que o felicitam pela noite.",
+    "traits": [
+      "apaixonado",
+      "impetuoso",
+      "dissimulado"
+    ],
+    "relations": [
+      {
+        "characterID": "genoveva",
+        "label": "namorada"
+      }
+    ],
+    "hasSpoilers": true,
+    "imageName": null
+  },
+  {
+    "id": "genoveva",
+    "name": "Genoveva",
+    "workID": "noite-de-almirante",
+    "work": "Noite de Almirante",
+    "role": "Namorada de Deolindo",
+    "summary": "Moça de vinte anos, vivaz e atrevida, Genoveva se relaciona com o marujo Deolindo e se encanta com os presentes que ele lhe dá.",
+    "story": "Recebe os brincos do namorado e os mostra à amiga com entusiasmo, deixando o rapaz em segundo plano. Quando ele anuncia que vai se matar, minimiza a ameaça e não se abala com o drama. O conto a deixa costurando com a amiga, como se nada tivesse acontecido.",
+    "traits": [
+      "vivaz",
+      "despreocupada",
+      "esperta"
+    ],
+    "relations": [
+      {
+        "characterID": "deolindo",
+        "label": "namorado"
+      }
+    ],
+    "hasSpoilers": true,
+    "imageName": null
+  },
+  {
+    "id": "mendonca",
+    "name": "Mendonça",
+    "workID": "miss-dollar",
+    "work": "Miss Dollar",
+    "role": "Rapaz que encontra e devolve a cadela",
+    "summary": "Rapaz da corte que encontra uma cadelinha perdida e se envolve com a dona dela, a jovem viúva Margarida.",
+    "story": "Ao achar Miss Dollar no Rocio, leva-a para casa e pensa em conservá-la, até ler o anúncio de devolução. Na casa da família, conhece Margarida e passa a frequentá-la. O casamento se realiza para salvar a reputação da moça, e a união, que começa fria, torna-se verdadeira com o tempo.",
+    "traits": [
+      "gentil",
+      "galante",
+      "orgulhoso"
+    ],
+    "relations": [
+      {
+        "characterID": "margarida",
+        "label": "esposa"
+      },
+      {
+        "characterID": "miss-dollar",
+        "label": "devolve a cadela"
+      }
+    ],
+    "hasSpoilers": true,
+    "imageName": null
+  },
+  {
+    "id": "margarida",
+    "name": "Margarida",
+    "workID": "miss-dollar",
+    "work": "Miss Dollar",
+    "role": "Jovem viúva e dona da cadela",
+    "summary": "Viúva de traços reservados, Margarida recusa vários pedidos de casamento e mantém distância da corte.",
+    "story": "Mantém-se indiferente aos comentários da sociedade e ao vaivém de pretendentes. Casa-se com Mendonça para salvar a própria reputação, e a relação é fria no início. Com o tempo, uma suspeita sua se mostra infundada, e o casamento se torna uma união de fato.",
+    "traits": [
+      "reservada",
+      "independente",
+      "sensata"
+    ],
+    "relations": [
+      {
+        "characterID": "mendonca",
+        "label": "marido"
+      },
+      {
+        "characterID": "miss-dollar",
+        "label": "dona"
+      }
+    ],
+    "hasSpoilers": true,
+    "imageName": null
+  },
+  {
+    "id": "miss-dollar",
+    "name": "Miss Dollar",
+    "workID": "miss-dollar",
+    "work": "Miss Dollar",
+    "role": "Cadelinha galga que cruza destinos",
+    "summary": "Cadelinha galga perdida numa noite do Rio de 1869, cuja fuga desencadeia encontros e reviravoltas na vida de dois jovens.",
+    "story": "Ao ser encontrada, ganha um anúncio com recompensa que atrai a atenção de muita gente. Passa do colo de Mendonça para a família de Margarida e serve de ponte entre os dois. Um dia, ao atravessar a rua, é atropelada por um carro e morre, deixando a dona em lágrimas.",
+    "traits": [
+      "graciosa",
+      "carinhosa",
+      "fiel"
+    ],
+    "relations": [
+      {
+        "characterID": "margarida",
+        "label": "cadela de Margarida"
+      },
+      {
+        "characterID": "mendonca",
+        "label": "encontrada por ele"
+      }
+    ],
+    "hasSpoilers": true,
+    "imageName": null
+  },
+  {
+    "id": "marianna",
+    "name": "Marianna",
+    "workID": "capitulo-dos-chapeus",
+    "work": "Capítulo dos Chapéus",
+    "role": "Esposa de Conrado Seabra",
+    "summary": "Esposa de um advogado, Marianna enfrenta uma briga doméstica por causa de um chapéu e sai pela cidade com a amiga Sofia.",
+    "story": "Ferida pela maneira como o marido a trata, sente vergonha e rancor diante da ironia dele. Ao sair com Sofia, deixa-se levar pelo passeio, que a leva a encontrar o antigo namorado. Entre o desejo de independência e a sensação de humilhação, vive uma tarde cheia de tentações e sentimentos contraditórios.",
+    "traits": [
+      "orgulhosa",
+      "ressentida",
+      "vaidosa"
+    ],
+    "relations": [
+      {
+        "characterID": "conrado-seabra",
+        "label": "marido"
+      },
+      {
+        "characterID": "sofia-chapeus",
+        "label": "amiga"
+      },
+      {
+        "characterID": "dr-vicoso",
+        "label": "antigo namorado"
+      }
+    ],
+    "hasSpoilers": true,
+    "imageName": null
+  },
+  {
+    "id": "conrado-seabra",
+    "name": "Conrado Seabra",
+    "workID": "capitulo-dos-chapeus",
+    "work": "Capítulo dos Chapéus",
+    "role": "Advogado e marido de Marianna",
+    "summary": "Bacharel de temperamento autoritário, Conrado Seabra trata a esposa com ironia e superioridade.",
+    "story": "Conhece bem o temperamento de Marianna e, quando ela se recusa a um pedido simples, reage com irritação e sarcasmo. Expõe suas razões em tom de teoria, o que humilha a mulher e a deixa confusa. Ao longo do dia, o conflito permanece no ar, mostrando o peso de sua autoridade doméstica.",
+    "traits": [
+      "autoritário",
+      "irônico",
+      "voluntarioso"
+    ],
+    "relations": [
+      {
+        "characterID": "marianna",
+        "label": "esposa"
+      }
+    ],
+    "hasSpoilers": true,
+    "imageName": null
+  },
+  {
+    "id": "sofia-chapeus",
+    "name": "Sofia",
+    "workID": "capitulo-dos-chapeus",
+    "work": "Capítulo dos Chapéus",
+    "role": "Amiga de Marianna",
+    "summary": "Amiga de Marianna, Sofia é segura de si e conduz a amiga por um passeio pela cidade, cheio de encontros e conversas.",
+    "story": "Tem trinta anos, é alta e forte, e é conhecida pelo seu jeito senhoril. Percebe o desgosto da amiga e a incentiva a se libertar, sem prometer soluções fáceis. Durante o passeio, conversa com Viçoso, antigo pretendente de Marianna, e a tarde ganha um novo rumo.",
+    "traits": [
+      "segura de si",
+      "decidida",
+      "sociável"
+    ],
+    "relations": [
+      {
+        "characterID": "marianna",
+        "label": "amiga"
+      },
+      {
+        "characterID": "dr-vicoso",
+        "label": "conhece Viçoso"
+      }
+    ],
+    "hasSpoilers": true,
+    "imageName": null
+  },
+  {
+    "id": "dr-vicoso",
+    "name": "Dr. Viçoso",
+    "workID": "capitulo-dos-chapeus",
+    "work": "Capítulo dos Chapéus",
+    "role": "Antigo namorado de Marianna",
+    "summary": "Antigo namorado de Marianna, reencontrado num passeio pela cidade, Viçoso retoma a conversa com ela com habilidade e insistência.",
+    "story": "Reaparece na cidade e comenta bailes, corridas e modas com as duas amigas. Aproveita cada oportunidade para se aproximar de Marianna e lembrar o passado. Sua presença faz a moça reavaliar o que sente e o que deve ao casamento.",
+    "traits": [
+      "galanteador",
+      "conversador",
+      "insistente"
+    ],
+    "relations": [
+      {
+        "characterID": "marianna",
+        "label": "antigo namorado"
+      },
+      {
+        "characterID": "sofia-chapeus",
+        "label": "conhecido"
+      }
+    ],
+    "hasSpoilers": true,
+    "imageName": null
+  },
+  {
+    "id": "pomada",
+    "name": "Pomada",
+    "workID": "segredo-do-bonzo",
+    "work": "O Segredo do Bonzo",
+    "role": "Bonzo idoso de Fucheo",
+    "summary": "Bonzo centenário de uma cidade do reino de Bungo, Pomada atrai multidões com seus ensinamentos sobre a vida futura.",
+    "story": "Com mais de cem anos, é muito lido e admirado pela gente da cidade, e recebe visitantes para conversas sobre a doutrina. Depois de ouvir suas explicações, o narrador e Diogo Meirelles repetem os prodígios do bonzo com experiências próprias, para mostrar que não passam de truques. Ao fim, o texto usa o nome Pomada como sinônimo de charlatão e de charlatanismo.",
+    "traits": [
+      "venerado",
+      "astuto",
+      "eloquente"
+    ],
+    "relations": [
+      {
+        "characterID": "diogo-meirelles",
+        "label": "visitado por ele"
+      }
+    ],
+    "hasSpoilers": true,
+    "imageName": null
+  },
+  {
+    "id": "diogo-meirelles",
+    "name": "Diogo Meirelles",
+    "workID": "segredo-do-bonzo",
+    "work": "O Segredo do Bonzo",
+    "role": "Companheiro do narrador nas visitas ao bonzo",
+    "summary": "Companheiro do narrador numa viagem a Fucheo, Diogo Meirelles visita o bonzo Pomada e participa das experiências que desmontam seus prodígios.",
+    "story": "Ao lado do narrador, presencia uma cena de rua que desperta o interesse de ambos, e os dois decidem visitar o bonzo. Depois, aplica as próprias experiências para imitar os truques de Pomada, e uma delas, a mais engenhosa, atrai doentes que buscam o seu auxílio. Os dois combinam de repetir as experiências, cada um por sua vez.",
+    "traits": [
+      "curioso",
+      "engenhoso",
+      "observador"
+    ],
+    "relations": [
+      {
+        "characterID": "pomada",
+        "label": "visita o bonzo"
+      }
+    ],
+    "hasSpoilers": true,
+    "imageName": null
+  }
+]

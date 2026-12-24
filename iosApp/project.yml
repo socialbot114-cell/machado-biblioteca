@@ -25,6 +25,9 @@ targets:
       - path: Resources/Texts
         type: folder
         buildPhase: resources
+      - path: Resources/Universe
+        type: folder
+        buildPhase: resources
       - path: Resources/Images
         type: folder
         buildPhase: resources

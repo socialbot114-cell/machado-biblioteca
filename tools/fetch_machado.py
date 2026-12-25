@@ -117,22 +117,54 @@ def subpages(prefix: str) -> list[str]:
     return [p["title"] for p in d["query"]["allpages"]]
 
 
-ROMAN = {"I": 1, "II": 2, "III": 3, "IV": 4, "V": 5, "VI": 6, "VII": 7, "VIII": 8,
-         "IX": 9, "X": 10, "XI": 11, "XII": 12, "XIII": 13, "XIV": 14, "XV": 15,
-         "XVI": 16, "XVII": 17, "XVIII": 18, "XIX": 19, "XX": 20}
+# Subpáginas do Wikisource que não são capítulos. "Versão para impressão" reúne o
+# livro inteiro e, se entrasse como capítulo, duplicaria o texto (busca, contagens).
+NON_CHAPTER_SUFFIXES = ("/Índice", "/Capa", "/Nota", "/Versão para impressão")
+
+
+def chapter_pages(prefix: str) -> list[str]:
+    return [s for s in subpages(prefix) if not s.endswith(NON_CHAPTER_SUFFIXES)]
+
+
+# Material que vem antes do capítulo I, na ordem em que aparece nas edições.
+FRONT_MATTER = ["Parte 1", "Dedicatória", "Prefácio", "Prólogo da 3ª edição",
+                "Prólogo da 4ª edição", "Advertência", "Advertência de 1874",
+                "Advertência de 1907", "Advertência da primeira edição",
+                "Advertência da nova edição"]
+ROMAN_VALUES = {"I": 1, "V": 5, "X": 10, "L": 50, "C": 100, "D": 500, "M": 1000}
+ROMAN_RE = re.compile(r"M{0,4}(CM|CD|D?C{0,3})(XC|XL|L?X{0,3})(IX|IV|V?I{0,3})")
+
+
+def roman_to_int(text: str):
+    """Converte numeral romano válido em inteiro; devolve None se não for um."""
+    if not text or not ROMAN_RE.fullmatch(text):
+        return None
+    total = 0
+    for i, ch in enumerate(text):
+        value = ROMAN_VALUES[ch]
+        total += -value if i + 1 < len(text) and ROMAN_VALUES[text[i + 1]] > value else value
+    return total
+
+
+def _component_key(part: str):
+    if part.isdigit():
+        return (1, int(part), "")
+    number = roman_to_int(part)
+    if number is not None:
+        return (1, number, "")
+    if part in FRONT_MATTER:
+        return (0, FRONT_MATTER.index(part), "")
+    return (2, 0, part)
 
 
 def roman_sort_key(title: str):
+    """Ordena subpáginas: prefácios, depois capítulos em ordem numérica.
+
+    Aceita sufixos aninhados, como "1888/XL" no Memorial de Aires. Numerais romanos
+    são convertidos de verdade (antes só até XX, e "CI" ficava antes de "II").
+    """
     suffix = title.split("/", 1)[1] if "/" in title else ""
-    if suffix in ROMAN:
-        return (0, ROMAN[suffix])
-    if re.fullmatch(r"C+|[CD]X*[LV]*|C+[IVXLCDM]*", suffix) and suffix not in ("Casa",):
-        try:
-            from roman import fromRoman  # optional
-            return (0, fromRoman(suffix))
-        except Exception:
-            pass
-    return (1, suffix)
+    return tuple(_component_key(part) for part in suffix.split("/"))
 
 
 MODERN = [
@@ -332,9 +364,7 @@ def build():
         print(f"== {title}", file=sys.stderr)
         try:
             if prefix:
-                subs = subpages(prefix)
-                # remove páginas não-capítulo conhecidas
-                subs = [s for s in subs if not s.endswith(("/Índice", "/Capa", "/Nota"))]
+                subs = chapter_pages(prefix)
                 chapters = fetch_chapters(subs)
             else:
                 chapters = fetch_single(page)

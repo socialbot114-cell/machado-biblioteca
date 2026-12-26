@@ -1,0 +1,350 @@
+{
+  "timeline": [
+    {
+      "year": 1839,
+      "title": "Nascimento",
+      "description": "Joaquim Maria Machado de Assis nasce no Rio de Janeiro, no Morro do Livramento, em família humilde, e passa a infância nessa região da Corte.",
+      "kind": "VIDA"
+    },
+    {
+      "year": 1840,
+      "title": "Início do Segundo Reinado",
+      "description": "Com a maioridade antecipada de D. Pedro II, começa o Segundo Reinado, período em que a Corte do Rio de Janeiro é o centro político e cultural do país.",
+      "kind": "BRASIL"
+    },
+    {
+      "year": 1850,
+      "title": "Lei Eusébio de Queirós",
+      "description": "Proíbe o tráfico transatlântico de pessoas escravizadas para o Brasil, mas a escravidão continua em vigor no país.",
+      "kind": "BRASIL"
+    },
+    {
+      "year": 1855,
+      "title": "Primeiras publicações",
+      "description": "Ainda jovem, inicia colaboração na imprensa e se aproxima do ambiente literário da Corte, onde os jornais e as revistas são o principal espaço de circulação das ideias.",
+      "kind": "VIDA"
+    },
+    {
+      "year": 1856,
+      "title": "Tipógrafo e revisor",
+      "description": "Trabalha como tipógrafo e revisor em oficinas de jornais e da imprensa da Corte, experiência que o aproxima da escrita e da correção de textos.",
+      "kind": "VIDA"
+    },
+    {
+      "year": 1857,
+      "title": "Madame Bovary",
+      "description": "Gustave Flaubert publica Madame Bovary, um dos marcos do realismo europeu, contemporâneo do início da vida literária de Machado.",
+      "kind": "MUNDO"
+    },
+    {
+      "year": 1859,
+      "title": "A Origem das Espécies",
+      "description": "Charles Darwin publica A Origem das Espécies, obra que transforma a ideia de evolução em tema central do pensamento científico do século XIX.",
+      "kind": "MUNDO"
+    },
+    {
+      "year": 1864,
+      "title": "Crisálidas",
+      "description": "Publica seu primeiro livro de poesias, consolidando sua presença literária.",
+      "kind": "OBRA"
+    },
+    {
+      "year": 1864,
+      "title": "Guerra do Paraguai",
+      "description": "Começa a Guerra do Paraguai, que vai até 1870. O Brasil integra a Tríplice Aliança ao lado de Argentina e Uruguai, com enorme custo humano e financeiro.",
+      "kind": "BRASIL"
+    },
+    {
+      "year": 1866,
+      "title": "Crime e Castigo",
+      "description": "Fiódor Dostoiévski publica Crime e Castigo, romance centrado na consciência e na culpa de seu protagonista, marco da análise psicológica na ficção.",
+      "kind": "MUNDO"
+    },
+    {
+      "year": 1869,
+      "title": "Casamento com Carolina",
+      "description": "Casa-se com Carolina Augusta Xavier de Novais, sua companheira por toda a vida.",
+      "kind": "VIDA"
+    },
+    {
+      "year": 1871,
+      "title": "Lei do Ventre Livre",
+      "description": "Declara livres os filhos de mulheres escravizadas nascidos a partir dessa data, medida gradual que antecede a abolição da escravidão.",
+      "kind": "BRASIL"
+    },
+    {
+      "year": 1872,
+      "title": "Ressurreição",
+      "description": "Publica seu primeiro romance, em que observa o amor com ironia e começa a construir uma obra de observação psicológica.",
+      "kind": "OBRA"
+    },
+    {
+      "year": 1873,
+      "title": "Funcionalismo público",
+      "description": "Ingressa no funcionalismo público, carreira que mantém por décadas em repartições do governo imperial, ao mesmo tempo em que escreve.",
+      "kind": "VIDA"
+    },
+    {
+      "year": 1876,
+      "title": "Helena",
+      "description": "Uma jovem chega a uma família abastada da Corte e transforma as certezas dos que a cercam.",
+      "kind": "OBRA"
+    },
+    {
+      "year": 1878,
+      "title": "Iaiá Garcia",
+      "description": "Romance sobre afetos e escolhas na sociedade carioca do Segundo Reinado, com o funcionário público Luís Garcia como figura central.",
+      "kind": "OBRA"
+    },
+    {
+      "year": 1881,
+      "title": "Memórias Póstumas",
+      "description": "Narrado por um defunto-autor, o romance marca uma ruptura decisiva e inaugura uma nova fase estética, com humor corrosivo e ironia.",
+      "kind": "OBRA"
+    },
+    {
+      "year": 1882,
+      "title": "O Alienista",
+      "description": "Em uma cidade do interior fluminense, o médico Simão Bacamarte funda a Casa Verde e transforma a loucura num problema de ciência e de poder.",
+      "kind": "OBRA"
+    },
+    {
+      "year": 1884,
+      "title": "Abolição no Ceará",
+      "description": "A província do Ceará declara extinta a escravidão em seu território, antecipando-se à lei nacional.",
+      "kind": "BRASIL"
+    },
+    {
+      "year": 1885,
+      "title": "Lei dos Sexagenários",
+      "description": "Liberta pessoas escravizadas com mais de 60 anos de idade, medida considerada insuficiente pelo movimento abolicionista.",
+      "kind": "BRASIL"
+    },
+    {
+      "year": 1888,
+      "title": "Lei Áurea",
+      "description": "Em 13 de maio, a Princesa Isabel assina a Lei Áurea, que extingue a escravidão no Brasil.",
+      "kind": "BRASIL"
+    },
+    {
+      "year": 1889,
+      "title": "Proclamação da República",
+      "description": "Em 15 de novembro, a monarquia é derrubada e a República é proclamada, com a Corte deixando de ser sede do poder imperial.",
+      "kind": "BRASIL"
+    },
+    {
+      "year": 1891,
+      "title": "Quincas Borba",
+      "description": "Rubião herda a fortuna e a filosofia do amigo Quincas Borba. A sátira do Humanitismo amplia o universo do Realismo machadiano.",
+      "kind": "OBRA"
+    },
+    {
+      "year": 1891,
+      "title": "Primeira Constituição republicana",
+      "description": "Promulgada em 24 de fevereiro, organiza o novo regime político, com a separação entre Igreja e Estado e a federação.",
+      "kind": "BRASIL"
+    },
+    {
+      "year": 1897,
+      "title": "Academia Brasileira de Letras",
+      "description": "Machado participa da fundação da Academia, em 1897, e torna-se seu primeiro presidente.",
+      "kind": "BRASIL"
+    },
+    {
+      "year": 1899,
+      "title": "Dom Casmurro",
+      "description": "Narrado por Bentinho, o romance revisita o amor por Capitu e a dúvida sobre uma traição que nunca se confirma. É um dos romances mais discutidos da língua portuguesa.",
+      "kind": "OBRA"
+    },
+    {
+      "year": 1904,
+      "title": "Esaú e Jacó",
+      "description": "Romance sobre dois gêmeos rivais, cuja história acompanha as mudanças políticas do Brasil no fim do Império e no início da República.",
+      "kind": "OBRA"
+    },
+    {
+      "year": 1904,
+      "title": "Aposentadoria do serviço público",
+      "description": "Aposenta-se do serviço público após décadas de trabalho na administração federal.",
+      "kind": "VIDA"
+    },
+    {
+      "year": 1906,
+      "title": "Pai contra mãe",
+      "description": "Conto sobre escravidão e pobreza no Rio do século XIX, em que a sobrevivência de uma família obriga a escolhas duras.",
+      "kind": "OBRA"
+    },
+    {
+      "year": 1908,
+      "title": "Memorial de Aires e morte",
+      "description": "Publica seu último romance, o diário de um diplomata aposentado, e morre no Rio de Janeiro em 29 de setembro.",
+      "kind": "VIDA"
+    }
+  ],
+  "places": [
+    {
+      "id": "rio-de-janeiro-da-corte",
+      "name": "Rio de Janeiro da Corte",
+      "description": "Capital do Império, centro político e social em que se passam várias das histórias de Machado. Ruas do centro, bairros da zona sul e subúrbios aparecem nas narrativas como espaços de sociabilidade, trabalho e intriga.",
+      "workIDs": ["dom", "brascubas", "quincas", "helena", "iaia", "esau", "memorial", "casa-velha", "miss-dollar", "alienista"]
+    },
+    {
+      "id": "rua-do-ouvidor",
+      "name": "Rua do Ouvidor",
+      "description": "Uma das ruas mais elegantes do centro do Rio no século XIX, ponto de compras, encontros e conversas. Aparece em várias obras como cenário de passeios, vaidades e comentários sociais.",
+      "workIDs": ["brascubas", "casa-velha", "dom", "esau", "espelho", "mao-e-luva", "memorial", "quincas", "ressurreicao"]
+    },
+    {
+      "id": "morro-do-livramento",
+      "name": "Morro do Livramento",
+      "description": "Elevação no Rio de Janeiro onde Machado nasce e passa a infância. Em Memórias Póstumas de Brás Cubas, o narrador evoca as travessuras infantis pelos morros do Livramento e da Conceição.",
+      "workIDs": ["brascubas"]
+    },
+    {
+      "id": "itaguai",
+      "name": "Itaguaí",
+      "description": "Cidade do interior fluminense que serve de cenário para O Alienista. Ali o médico Simão Bacamarte funda a Casa Verde, asilo que muda a noção de loucura e de normalidade da população.",
+      "workIDs": ["alienista"]
+    },
+    {
+      "id": "barbacena",
+      "name": "Barbacena",
+      "description": "Cidade de Minas Gerais onde parte da trajetória de Rubião se desenrola. Durante a narrativa, cartas de Quincas Borba chegam até a cidade vindas do Rio de Janeiro.",
+      "workIDs": ["quincas"]
+    },
+    {
+      "id": "botafogo",
+      "name": "Botafogo",
+      "description": "Bairro da zona sul do Rio, à beira da baía, onde vivem famílias da elite carioca e se passeia pela praia. Aparece em diversas obras como endereço de casas de família e de encontros.",
+      "workIDs": ["dona-benedita", "ressurreicao", "esau", "quincas", "mao-e-luva", "memorial", "cartomante", "brascubas"]
+    },
+    {
+      "id": "petropolis",
+      "name": "Petrópolis",
+      "description": "Cidade serrana perto da Corte, para onde a elite carioca costuma viajar e onde mantém casas de veraneio. Aparece como destino de viagens e de temporadas em Dom Casmurro, Esaú e Jacó, Quincas Borba e Memorial de Aires.",
+      "workIDs": ["dom", "esau", "quincas", "memorial"]
+    },
+    {
+      "id": "catumbi",
+      "name": "Catumbi",
+      "description": "Bairro vizinho ao centro do Rio, onde moram Fortunato, personagem de A Causa Secreta, e o casal que Félix procura em Ressurreição.",
+      "workIDs": ["causa-secreta", "ressurreicao"]
+    },
+    {
+      "id": "engenho-novo",
+      "name": "Engenho Novo",
+      "description": "Subúrbio do Rio ligado ao centro por trem, na linha da Central. Em Dom Casmurro, Bentinho reconstrói no Engenho Novo a casa da infância, na antiga rua de Mata-cavalos.",
+      "workIDs": ["dom"]
+    },
+    {
+      "id": "mata-cavalos",
+      "name": "Rua de Mata-cavalos",
+      "description": "Rua da Corte, em grafia antiga Matacavallos, onde fica a casa da família de Bentinho em Dom Casmurro. A rua também é citada em Memórias Póstumas, em A Causa Secreta e em Miss Dollar.",
+      "workIDs": ["dom", "brascubas", "causa-secreta", "miss-dollar"]
+    },
+    {
+      "id": "santa-teresa",
+      "name": "Santa Teresa",
+      "description": "Morro e bairro do Rio que aparecem em O Espelho, Iaiá Garcia, Dom Casmurro e Quincas Borba. Em Iaiá Garcia, o funcionário público Luís Garcia escolhe uma casa modesta no lugar menos povoado do morro.",
+      "workIDs": ["iaia", "espelho", "dom", "quincas"]
+    },
+    {
+      "id": "valongo",
+      "name": "Valongo",
+      "description": "Região portuária do Rio de Janeiro, onde funcionou o principal mercado de pessoas escravizadas do século XIX. Em Pai contra mãe, o escravizado comprado no Valongo é personagem de um dos contos mais duros de Machado, e em Memórias Póstumas um episódio ligado ao lugar é narrado com tom sombrio.",
+      "workIDs": ["pai-contra-mae", "brascubas"]
+    }
+  ],
+  "themes": [
+    {
+      "id": "ironia",
+      "term": "Ironia",
+      "definition": "Recurso em que o sentido aparente de uma frase contradiz ou zomba do que se pretende dizer. Em Machado, a ironia atravessa a fala do narrador, as convenções sociais e a própria ideia de verdade, quase sempre com humor.",
+      "workIDs": ["brascubas", "teoria-medalhao", "alienista", "cartomante", "igreja-do-diabo"]
+    },
+    {
+      "id": "narrador-nao-confiavel",
+      "term": "Narrador não confiável",
+      "definition": "Narrador cujo relato não pode ser aceito sem desconfiança, porque omite, distorce ou se contradiz. Em Dom Casmurro, a dúvida sobre a traição de Capitu nasce da própria narração de Bentinho, e em Memórias Póstumas o narrador defunto também conduz a leitura à sua maneira.",
+      "workIDs": ["dom", "brascubas"]
+    },
+    {
+      "id": "metalinguagem-dialogo-com-o-leitor",
+      "term": "Metalinguagem e diálogo com o leitor",
+      "definition": "Momentos em que o narrador conversa diretamente com o leitor, comenta a própria escrita ou expõe as convenções do romance. Esse recurso aproxima o leitor do processo de narração e transforma a leitura em jogo de cumplicidade e questionamento.",
+      "workIDs": ["brascubas", "dom", "esau", "mao-e-luva", "quincas"]
+    },
+    {
+      "id": "humanitismo",
+      "term": "Humanitismo",
+      "definition": "Filosofia criada por Quincas Borba, em que a vida aparece como uma luta na qual vence o mais forte, e o vencedor passa a ser justificado por isso. Machado a usa para satirizar doutrinas que legitimam a desigualdade e a ambição, e ela também é citada em Memórias Póstumas.",
+      "workIDs": ["quincas", "brascubas"]
+    },
+    {
+      "id": "realismo-psicologico",
+      "term": "Realismo psicológico",
+      "definition": "Tendência de explorar os motivos, as contradições e a vida interior das personagens, em vez de apenas descrever o ambiente. Em Machado, a análise psicológica aparece nas dúvidas de Bentinho, nas reflexões de Brás Cubas e nas obsessões de personagens de contos como Uns Braços.",
+      "workIDs": ["dom", "brascubas", "ressurreicao", "causa-secreta", "uns-bracos"]
+    },
+    {
+      "id": "relativizacao-da-loucura",
+      "term": "Relativização da loucura",
+      "definition": "Questionamento sobre quem define o que é loucura e o que é normalidade. Em O Alienista, o médico Simão Bacamarte amplia tanto os critérios de internação que quase toda a cidade passa a parecer passível de ser internada, expondo o poder da ciência e das instituições.",
+      "workIDs": ["alienista"]
+    },
+    {
+      "id": "escravidao-e-sociedade",
+      "term": "Escravidão e sociedade",
+      "definition": "A escravidão como base da sociedade imperial brasileira, que molda relações de trabalho, favores e desigualdade. Machado a trata de forma direta em Pai contra mãe e a expõe, em Memórias Póstumas, Helena e Quincas Borba, como parte do cotidiano das famílias da Corte.",
+      "workIDs": ["pai-contra-mae", "brascubas", "helena", "quincas"]
+    },
+    {
+      "id": "ambicao-e-vaidade",
+      "term": "Ambição e vaidade",
+      "definition": "Desejo de prestígio, dinheiro e reconhecimento social, muitas vezes disfarçado de virtude. Em Teoria do Medalhão, A Mão e a Luva e Quincas Borba, personagens buscam posição social por meio de aparência, cálculo e casamentos de interesse.",
+      "workIDs": ["teoria-medalhao", "homem-celebre", "quincas", "mao-e-luva"]
+    },
+    {
+      "id": "ciume-e-duvida",
+      "term": "Ciúme e dúvida",
+      "definition": "Sentimento de desconfiança amorosa que, em Machado, costuma nascer de indícios frágeis e de interpretações da própria mente. Em Dom Casmurro, o ciúme de Bentinho transforma gestos e lembranças em prova sem que a dúvida se resolva, e em Capítulo dos Chapéus um mal-entendido faz nascer o mesmo sentimento.",
+      "workIDs": ["dom", "capitulo-dos-chapeus"]
+    },
+    {
+      "id": "capitulo-curto",
+      "term": "O capítulo curto",
+      "definition": "Capítulos de poucas linhas, às vezes com uma única frase, que quebram o ritmo da narrativa e funcionam como pausa, comentário ou ironia. Em Memórias Póstumas há capítulos de pouquíssimas palavras, e em Dom Casmurro o capítulo CXIX é curtíssimo e se dirige diretamente à leitora.",
+      "workIDs": ["brascubas", "dom"]
+    },
+    {
+      "id": "fantastico-e-sobrenatural",
+      "term": "Fantástico e sobrenatural",
+      "definition": "Elementos que escapam à lógica realista, como o diabo, a adivinhação e experiências impossíveis, usados para criticar a crença e a vaidade humana. Em A Igreja do Diabo, o próprio Diabo funda uma igreja, e em A Cartomante a crença na adivinha influencia o desfecho.",
+      "workIDs": ["igreja-do-diabo", "cartomante", "espelho"]
+    },
+    {
+      "id": "folhetim",
+      "term": "Folhetim",
+      "definition": "Forma de publicação em rodapés de jornal, com trechos de romances e contos divididos em capítulos para leitura periódica. Machado publicou parte importante de sua obra nessa forma, e Quincas Borba menciona o folhetim como parte da imprensa da época.",
+      "workIDs": ["quincas"]
+    },
+    {
+      "id": "segundo-reinado",
+      "term": "Segundo Reinado",
+      "definition": "Período da monarquia brasileira entre 1840 e 1889, sob D. Pedro II. Na Corte do Rio, a elite, a escravidão e a política imperial formam o pano de fundo de romances como Dom Casmurro e Iaiá Garcia.",
+      "workIDs": ["dom", "iaia", "esau"]
+    },
+    {
+      "id": "realismo-brasileiro",
+      "term": "Realismo brasileiro",
+      "definition": "Movimento literário que, a partir de Memórias Póstumas de Brás Cubas (1881), privilegia a observação crítica da sociedade, a análise psicológica e a ironia, em oposição aos excessos sentimentais do Romantismo. Machado é seu principal nome.",
+      "workIDs": ["brascubas", "quincas", "dom"]
+    },
+    {
+      "id": "memoria-e-lembranca",
+      "term": "Memória e lembrança",
+      "definition": "Tema central das obras em que a narração parte de lembranças, muitas vezes incertas. Em Dom Casmurro, Bentinho reorganiza o passado para sustentar a sua versão, e em Memorial de Aires um diplomata aposentado revisita o tempo em um diário.",
+      "workIDs": ["dom", "brascubas", "memorial"]
+    }
+  ]
+}

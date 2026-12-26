@@ -1,0 +1,66 @@
+[
+  {
+    "id": "para-comecar",
+    "title": "Para começar",
+    "subtitle": "Contos curtos e um primeiro romance para entrar em Machado",
+    "description": "Este percurso reúne textos curtos, com humor direto e situações fáceis de acompanhar. A ideia é ganhar familiaridade com a ironia do autor antes de enfrentar os romances mais longos. O último passo é um romance de costumes, mais sereno, que serve de ponte.",
+    "workIDs": ["cartomante", "homem-celebre", "igreja-do-diabo", "alienista", "helena"],
+    "audience": "Para quem está começando"
+  },
+  {
+    "id": "contos-essenciais",
+    "title": "Contos essenciais",
+    "subtitle": "Uma seleção de contos com tons e temas diferentes",
+    "description": "Os contos a seguir passam pela sátira, pela crueldade, pela escravidão e pela ciência, em registros que vão do humor à melancolia. Lidos em sequência, mostram a amplitude do autor no formato curto. É um bom percurso para quem prefere leituras em pequenas doses.",
+    "workIDs": ["cartomante", "espelho", "teoria-medalhao", "pai-contra-mae", "causa-secreta", "alienista"],
+    "audience": "Para quem prefere leituras curtas"
+  },
+  {
+    "id": "ciume-e-duvida",
+    "title": "Ciúme e dúvida",
+    "subtitle": "Desconfiança, desejo e ambiguidade nas relações",
+    "description": "Este percurso acompanha o ciúme em formas diversas, do juramento de um marinheiro à briga de um casal por causa de um chapéu. Ele termina com o romance em que a dúvida se torna a própria matéria da narrativa. Vale ler os contos antes para perceber como o tema se intensifica.",
+    "workIDs": ["noite-de-almirante", "uns-bracos", "capitulo-dos-chapeus", "dom"],
+    "audience": "Para quem gosta de histórias de amor e suspeita"
+  },
+  {
+    "id": "ciencia-poder-e-loucura",
+    "title": "Ciência, poder e loucura",
+    "subtitle": "Saber, autoridade e os limites da razão",
+    "description": "Aqui o foco são os personagens que se apoiam na ciência ou na razão para exercer poder sobre os outros. Os textos mostram como a vaidade intelectual e as convenções sociais podem transformar o saber em instrumento de controle. Também aparecem as fronteiras incertas entre normalidade e loucura.",
+    "workIDs": ["segredo-do-bonzo", "serenissima-republica", "espelho", "enfermeiro", "alienista"],
+    "audience": "Para leitores interessados em filosofia e sátira"
+  },
+  {
+    "id": "narradores-pouco-confiaveis",
+    "title": "Narradores pouco confiáveis",
+    "subtitle": "Quando quem conta a história não é de confiança",
+    "description": "Este percurso reúne narradores que justificam, omitem ou exageram o que contam. Cada texto exige que o leitor desconfie um pouco da voz que está ouvindo. A leitura comparada mostra como o autor usa a própria narração como recurso de ironia.",
+    "workIDs": ["noite-de-almirante", "enfermeiro", "brascubas", "dom"],
+    "audience": "Para leitores que gostam de quebra-cabeças narrativos"
+  },
+  {
+    "id": "rio-de-janeiro-do-imperio",
+    "title": "Rio de Janeiro do Império",
+    "subtitle": "A Corte, seus salões e suas ruas",
+    "description": "Os textos deste percurso funcionam como um mapa afetivo da cidade no século XIX, com seus salões, bairros, festas e hierarquias. Cada obra mostra um recorte diferente da vida carioca, da sociedade elegante às ruas mais modestas. Ler em ordem ajuda a perceber como a cidade muda de um livro para o outro.",
+    "workIDs": ["helena", "ressurreicao", "iaia", "miss-dollar", "homem-celebre"],
+    "audience": "Para quem se interessa pela história do Rio"
+  },
+  {
+    "id": "amor-e-ambicao",
+    "title": "Amor e ambição",
+    "subtitle": "Casamentos, interesses e desejos de ascensão",
+    "description": "Este percurso mostra como o casamento e a ambição social se entrelaçam nos textos de Machado. Entre comédias de costumes e uma sátira sobre fortuna e filosofia, o leitor vê o afeto disputar espaço com o cálculo. O percurso termina com a sátira sobre fortuna e filosofia, em que a ambição de um homem comum se torna o centro da história.",
+    "workIDs": ["mao-e-luva", "dona-benedita", "quincas"],
+    "audience": "Para quem gosta de comédia de costumes"
+  },
+  {
+    "id": "da-monarquia-a-republica",
+    "title": "Da Monarquia à República",
+    "subtitle": "Política, família e mudança de regime",
+    "description": "Os textos deste percurso acompanham o Brasil em transição, da política do Império às primeiras décadas republicanas. Machado observa essas mudanças pelo ângulo das famílias, das eleições e da vida privada, com ironia. Começa com a lembrança de um cônego que escrevia sobre a política do período regencial e termina num diário escrito no fim do Império.",
+    "workIDs": ["casa-velha", "serenissima-republica", "esau", "memorial"],
+    "audience": "Para leitores interessados em história e política"
+  }
+]

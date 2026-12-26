@@ -16,8 +16,7 @@ by_id = {m["id"]: m for m in index}
 for (wid, title, year, cat, page, prefix, desc, ctx, chars) in targets:
     print(f"== {title}", file=sys.stderr, flush=True)
     if prefix:
-        subs = fm.subpages(prefix)
-        subs = [s for s in subs if not s.endswith(("/Índice", "/Capa", "/Nota"))]
+        subs = fm.chapter_pages(prefix)
         chapters = fm.fetch_chapters(subs)
     else:
         chapters = fm.fetch_single(page)

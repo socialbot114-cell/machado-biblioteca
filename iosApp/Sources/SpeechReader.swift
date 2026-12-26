@@ -1,7 +1,19 @@
 import AVFoundation
 import Foundation
 
+struct NarrationSpeed: Identifiable, Hashable {
+    let label: String
+    let rate: Float
+    var id: String { label }
+}
+
 final class SpeechReader: NSObject, ObservableObject {
+    static let speeds: [NarrationSpeed] = [
+        NarrationSpeed(label: "Mais lenta", rate: 0.40),
+        NarrationSpeed(label: "Normal", rate: AVSpeechUtteranceDefaultSpeechRate),
+        NarrationSpeed(label: "Mais rápida", rate: 0.60)
+    ]
+
     @Published private(set) var isSpeaking = false
     @Published private(set) var isPaused = false
     @Published private(set) var currentParagraphIndex = -1
@@ -50,6 +62,14 @@ final class SpeechReader: NSObject, ObservableObject {
         currentParagraphIndex = -1
         currentUtterance = nil
         try? AVAudioSession.sharedInstance().setActive(false)
+    }
+
+    func setRate(_ value: Float) {
+        rate = value
+        // A velocidade vale a partir do próximo trecho; se já estiver narrando, recomeça do parágrafo atual.
+        if isSpeaking || isPaused {
+            speak(paragraphs, startAt: max(currentParagraphIndex, 0))
+        }
     }
 
     func chooseVoice(_ voice: AVSpeechSynthesisVoice) {

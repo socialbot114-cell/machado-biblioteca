@@ -1,0 +1,1687 @@
+[
+  {
+    "id": "capitu",
+    "name": "Capitu",
+    "workID": "dom",
+    "work": "Dom Casmurro",
+    "role": "Esposa de Bentinho e centro da dúvida do romance",
+    "summary": "Companheira de infância de Bentinho, Capitu é uma jovem inteligente e observadora. Sua figura é sempre vista pelos olhos do narrador, o que a torna uma das personagens mais debatidas da literatura brasileira.",
+    "story": "Filha de uma família com quem a de Bentinho mantém relações antigas, cresce ao lado do narrador entre visitas, conversas e os primeiros sinais de afeto. Casa-se com Bentinho e tem com ele o filho Ezequiel. Anos depois, a família viaja à Europa, e o desfecho do casamento, reconstruído pelo narrador, é o eixo do livro.",
+    "traits": [
+      "Inteligente e observadora",
+      "Segura de si",
+      "Ambígua no olhar do narrador",
+      "Vivaz"
+    ],
+    "relations": [
+      {
+        "characterID": "bentinho",
+        "label": "Marido de Bentinho"
+      },
+      {
+        "characterID": "ezequiel",
+        "label": "Mãe de Ezequiel"
+      },
+      {
+        "characterID": "escobar",
+        "label": "Convívio próximo com Escobar e a esposa dele, amiga de escola"
+      }
+    ],
+    "imageName": "avatar_capitu",
+    "hasSpoilers": true
+  },
+  {
+    "id": "bentinho",
+    "name": "Bentinho",
+    "workID": "dom",
+    "work": "Dom Casmurro",
+    "role": "Narrador-protagonista de Dom Casmurro",
+    "summary": "Narrador do livro, Bentinho reconstrói a juventude para explicar a si mesmo e ao leitor o que aconteceu com seu casamento.",
+    "story": "Filho de Dona Glória, cresce com a promessa de se tornar padre e frequenta o seminário, onde faz amizade com Escobar. Deixa a vida religiosa, forma-se em Direito e casa-se com Capitu, com quem tem o filho Ezequiel. Ao escrever a própria história, transforma a memória em uma espécie de processo, em que cada lembrança serve para sustentar uma suspeita.",
+    "traits": [
+      "Narrador parcial",
+      "Irônico",
+      "Ciumento",
+      "Ansioso por controlar a versão dos fatos"
+    ],
+    "relations": [
+      {
+        "characterID": "capitu",
+        "label": "Esposa de Bentinho"
+      },
+      {
+        "characterID": "ezequiel",
+        "label": "Pai de Ezequiel"
+      },
+      {
+        "characterID": "escobar",
+        "label": "Amigo do seminário"
+      },
+      {
+        "characterID": "dona-gloria",
+        "label": "Filho de Dona Glória"
+      },
+      {
+        "characterID": "jose-dias",
+        "label": "Agregado que o auxilia desde a juventude"
+      },
+      {
+        "characterID": "tio-cosme",
+        "label": "Sobrinho de Tio Cosme"
+      }
+    ],
+    "imageName": null,
+    "hasSpoilers": true
+  },
+  {
+    "id": "escobar",
+    "name": "Escobar",
+    "workID": "dom",
+    "work": "Dom Casmurro",
+    "role": "Amigo do seminário e marido de Sancha",
+    "summary": "Colega de seminário de Bentinho, Escobar torna-se um amigo próximo da família e um homem trabalhador e cordial.",
+    "story": "Ele e Bentinho dividem a experiência do seminário, e Escobar casa-se com Sancha, amiga de escola de Capitu. A convivência entre os dois casais é constante, e o nome que o filho do narrador recebe é o mesmo do amigo. Escobar morre afogado ao nadar no mar, em um episódio narrado nas partes finais do livro.",
+    "traits": [
+      "Trabalhador",
+      "Cordial",
+      "Próximo da família"
+    ],
+    "relations": [
+      {
+        "characterID": "bentinho",
+        "label": "Amigo do seminário de Bentinho"
+      },
+      {
+        "characterID": "capitu",
+        "label": "Convívio próximo com Capitu"
+      },
+      {
+        "characterID": "ezequiel",
+        "label": "Tem o nome dado ao filho do casal"
+      }
+    ],
+    "imageName": null,
+    "hasSpoilers": true
+  },
+  {
+    "id": "dona-gloria",
+    "name": "Dona Glória",
+    "workID": "dom",
+    "work": "Dom Casmurro",
+    "role": "Mãe de Bentinho, viúva e devota",
+    "summary": "Mãe de Bentinho e viúva muito devota, Dona Glória faz do filho o centro de seus planos e de suas promessas.",
+    "story": "Depois de ficar viúva, cria o filho com o apoio de parentes e de agregados da casa. Ao fazer uma promessa religiosa, decide que Bentinho seguirá a vida eclesiástica, decisão que dá início à trajetória do narrador. Sua figura representa a família tradicional e a fé que orientam o cotidiano da época.",
+    "traits": [
+      "Devota",
+      "Zelosa com o filho",
+      "Ligada às tradições"
+    ],
+    "relations": [
+      {
+        "characterID": "bentinho",
+        "label": "Mãe de Bentinho"
+      },
+      {
+        "characterID": "jose-dias",
+        "label": "Acolhe José Dias como agregado da casa"
+      }
+    ],
+    "imageName": null,
+    "hasSpoilers": false
+  },
+  {
+    "id": "jose-dias",
+    "name": "José Dias",
+    "workID": "dom",
+    "work": "Dom Casmurro",
+    "role": "Agregado da família de Bentinho",
+    "summary": "Agregado da casa de Bentinho, José Dias é um homem solícito e cheio de opiniões, sempre presente nas conversas da família.",
+    "story": "Vive como dependente da casa e ajuda Bentinho em pequenas tarefas, mas também em comentários que moldam o clima das conversas. É ele quem levanta suspeitas sobre a intimidade de Bentinho e Capitu ainda na juventude, suspeitas que o narrador depois rememora. Seu tom exagerado e cheio de expressões feitas faz dele uma das figuras mais vivas do livro.",
+    "traits": [
+      "Solícito",
+      "Falante e cheio de expressões",
+      "Dado a exageros"
+    ],
+    "relations": [
+      {
+        "characterID": "bentinho",
+        "label": "Agregado que auxilia Bentinho"
+      },
+      {
+        "characterID": "dona-gloria",
+        "label": "Agregado da casa de Dona Glória"
+      },
+      {
+        "characterID": "ezequiel",
+        "label": "Dá apelidos carinhosos ao menino Ezequiel"
+      }
+    ],
+    "imageName": null,
+    "hasSpoilers": true
+  },
+  {
+    "id": "ezequiel",
+    "name": "Ezequiel",
+    "workID": "dom",
+    "work": "Dom Casmurro",
+    "role": "Filho de Bentinho e Capitu",
+    "summary": "Filho do casal protagonista, Ezequiel é uma presença constante na narrativa e um motivo de reflexão para o pai.",
+    "story": "Recebe o nome de Ezequiel, que era também o do amigo Escobar, e cresce como um menino vivaz, com todas as vocações possíveis, como observa o narrador. À medida que se desenvolve, suas feições passam a ser comparadas às de Escobar, e o pai passa a ver semelhanças que reforçam sua suspeita. O filho torna-se, assim, um dos principais motivos da dúvida que atravessa o livro.",
+    "traits": [
+      "Vivaz e curioso",
+      "Observado de perto pelo pai",
+      "Cheio de vocações possíveis"
+    ],
+    "relations": [
+      {
+        "characterID": "bentinho",
+        "label": "Filho de Bentinho"
+      },
+      {
+        "characterID": "capitu",
+        "label": "Filho de Capitu"
+      },
+      {
+        "characterID": "escobar",
+        "label": "Recebe o nome do amigo Escobar"
+      },
+      {
+        "characterID": "jose-dias",
+        "label": "Alvo de apelidos carinhosos de José Dias"
+      }
+    ],
+    "imageName": null,
+    "hasSpoilers": true
+  },
+  {
+    "id": "tio-cosme",
+    "name": "Tio Cosme",
+    "workID": "dom",
+    "work": "Dom Casmurro",
+    "role": "Tio de Bentinho",
+    "summary": "Tio de Bentinho, costuma minimizar os boatos e as preocupações que circulam pela família.",
+    "story": "Presente nas conversas da casa, costuma responder às suspeitas de José Dias com descaso. Sua postura contrasta com a desconfiança que cresce no sobrinho ao longo da narrativa. Para ele, as desconfianças não passam de imaginações, e as crianças apenas se divertem juntas.",
+    "traits": [
+      "Descontraído",
+      "Cético com boatos",
+      "Presente nas reuniões da família"
+    ],
+    "relations": [
+      {
+        "characterID": "bentinho",
+        "label": "Tio de Bentinho"
+      },
+      {
+        "characterID": "jose-dias",
+        "label": "Discorda das suspeitas de José Dias"
+      }
+    ],
+    "imageName": null,
+    "hasSpoilers": true
+  },
+  {
+    "id": "brascubas",
+    "name": "Brás Cubas",
+    "workID": "brascubas",
+    "work": "Memórias Póstumas",
+    "role": "Narrador-protagonista, defunto-autor",
+    "summary": "Narrador que relata a própria vida depois de morto, com humor, vaidade e uma liberdade de espírito incomum.",
+    "story": "Na juventude, convive com colegas de escola, entre eles Quincas Borba, e se envolve com mulheres como Marcela e Virgília. Sua vida é contada em digressões cheias de ironia, que desmontam a ideia de uma existência exemplar. Ao longo do livro, reencontra pessoas do passado e observa, com distanciamento, os próprios fracassos.",
+    "traits": [
+      "Irônico",
+      "Vaidoso",
+      "Digressivo"
+    ],
+    "relations": [
+      {
+        "characterID": "quincas-borba-amigo",
+        "label": "Colega de escola na juventude"
+      },
+      {
+        "characterID": "virgilia",
+        "label": "Prima e figura central de sua vida amorosa"
+      },
+      {
+        "characterID": "marcela",
+        "label": "Mulher que o cativa na juventude"
+      },
+      {
+        "characterID": "eugenia",
+        "label": "Reencontrada mais tarde"
+      },
+      {
+        "characterID": "sabina",
+        "label": "Irmã"
+      },
+      {
+        "characterID": "lobo-neves",
+        "label": "Figura do círculo social que o cerca"
+      }
+    ],
+    "imageName": "avatar_bras_cubas",
+    "hasSpoilers": true
+  },
+  {
+    "id": "virgilia",
+    "name": "Virgília",
+    "workID": "brascubas",
+    "work": "Memórias Póstumas",
+    "role": "Prima de Brás e esposa de Lobo Neves",
+    "summary": "Prima de Brás Cubas e casada com Lobo Neves, Virgília é elegante e sedutora e ocupa um lugar ambíguo na vida do narrador.",
+    "story": "Recebe Brás em reuniões sociais com graça, sempre dentro das aparências de uma vida conjugal respeitável. Ela reaparece em vários momentos do livro e serve de espelho para a vaidade do narrador e para o modo como ele enxerga o amor e o casamento. Brás a encontra em uma reunião íntima, onde ela o recebe com uma frase gentil e o convida para dançar.",
+    "traits": [
+      "Elegante",
+      "Vivaz",
+      "Ambígua"
+    ],
+    "relations": [
+      {
+        "characterID": "brascubas",
+        "label": "Prima de Brás"
+      },
+      {
+        "characterID": "lobo-neves",
+        "label": "Casada com Lobo Neves"
+      }
+    ],
+    "imageName": null,
+    "hasSpoilers": false
+  },
+  {
+    "id": "quincas-borba-amigo",
+    "name": "Quincas Borba",
+    "workID": "brascubas",
+    "work": "Memórias Póstumas",
+    "role": "Colega de escola de Brás e filósofo do Humanitismo",
+    "summary": "Colega de escola de Brás Cubas, Quincas Borba torna-se um pensador de ideias próprias e de tom provocador.",
+    "story": "Na juventude, faz parte do grupo de colegas de Brás e às vezes é cruel com os mais frágeis. Mais tarde, reaparece como filósofo e apresenta a Brás o Humanitismo, sistema que pretende explicar tudo e que convive com os prazeres da vida. Sua figura liga as Memórias Póstumas ao romance Quincas Borba, em que retorna como amigo de Rubião.",
+    "traits": [
+      "Filosófico",
+      "Provocador",
+      "Excêntrico"
+    ],
+    "relations": [
+      {
+        "characterID": "brascubas",
+        "label": "Colega de escola de Brás"
+      },
+      {
+        "characterID": "quincas-borba-filosofo",
+        "label": "Mesmo personagem, retratado em Quincas Borba"
+      }
+    ],
+    "imageName": null,
+    "hasSpoilers": true
+  },
+  {
+    "id": "marcela",
+    "name": "Marcela",
+    "workID": "brascubas",
+    "work": "Memórias Póstumas",
+    "role": "Jovem espanhola que cativa Brás na juventude",
+    "summary": "Jovem de temperamento leve e desembaraçado, Marcela cativa Brás em uma fase de sua juventude.",
+    "story": "Marcela é descrita como alguém que vive sem grandes rigores morais, e a relação com Brás é narrada com ironia. A personagem ajuda o leitor a perceber como o narrador enxerga o amor e as convenções sociais da época. O narrador confessa o encanto que ela exerce sobre ele, sem disfarçar o desejo.",
+    "traits": [
+      "Lépida",
+      "Desembaraçada",
+      "Sem rigor moral"
+    ],
+    "relations": [
+      {
+        "characterID": "brascubas",
+        "label": "Cativa Brás na juventude"
+      }
+    ],
+    "imageName": null,
+    "hasSpoilers": false
+  },
+  {
+    "id": "eugenia",
+    "name": "Eugênia",
+    "workID": "brascubas",
+    "work": "Memórias Póstumas",
+    "role": "Filha de D. Eusébia, reencontrada por Brás",
+    "summary": "Moça marcada por uma limitação física, Eugênia reaparece na vida de Brás e é lembrada pelo narrador com delicadeza.",
+    "story": "Filha de D. Eusébia, é apresentada a Brás e reencontrada mais tarde, ainda com a perna comprometida e um semblante triste. O reencontro é narrado com compaixão, e a personagem ajuda a compor o retrato da sociedade que cerca o narrador. O narrador desconhece os acontecimentos da vida dela entre os encontros.",
+    "traits": [
+      "Melancólica",
+      "Marcada por limitação física",
+      "Ligada à mãe, D. Eusébia"
+    ],
+    "relations": [
+      {
+        "characterID": "brascubas",
+        "label": "Reencontrada por Brás"
+      }
+    ],
+    "imageName": null,
+    "hasSpoilers": false
+  },
+  {
+    "id": "lobo-neves",
+    "name": "Lobo Neves",
+    "workID": "brascubas",
+    "work": "Memórias Póstumas",
+    "role": "Marido de Virgília e político",
+    "summary": "Marido de Virgília, Lobo Neves ocupa posições de destaque na política e aparece como figura de prestígio no círculo social do narrador.",
+    "story": "Casado com Virgília, Lobo Neves é nomeado presidente de província, mas recusa a nomeação por uma questão formal ligada à data do decreto. Sua presença social e política ajuda a retratar a elite do Rio de Janeiro com que Brás convive. O narrador o menciona como parte do mesmo círculo em que se movimenta Virgília.",
+    "traits": [
+      "Ligado à política",
+      "Formal",
+      "Presente no círculo social"
+    ],
+    "relations": [
+      {
+        "characterID": "virgilia",
+        "label": "Esposa de Lobo Neves"
+      },
+      {
+        "characterID": "brascubas",
+        "label": "Figura do círculo social de Brás"
+      }
+    ],
+    "imageName": null,
+    "hasSpoilers": false
+  },
+  {
+    "id": "sabina",
+    "name": "Sabina",
+    "workID": "brascubas",
+    "work": "Memórias Póstumas",
+    "role": "Irmã de Brás, casada com Cotrim",
+    "summary": "Irmã de Brás Cubas, casada com Cotrim, aparece com frequência nas cenas de convívio familiar.",
+    "story": "Sabina é uma das primeiras personagens apresentadas pelo narrador, que a menciona ao lado do marido logo no início do livro. Sua presença nos eventos da família ajuda a retratar o universo social e doméstico que cerca Brás. Ao lado do marido, Cotrim, ela aparece entre as pessoas que acompanham Brás em uma das primeiras cenas do livro.",
+    "traits": [
+      "Ligada à família",
+      "Presente em eventos sociais",
+      "Discreta na narrativa"
+    ],
+    "relations": [
+      {
+        "characterID": "brascubas",
+        "label": "Irmã de Brás"
+      }
+    ],
+    "imageName": null,
+    "hasSpoilers": false
+  },
+  {
+    "id": "rubiao",
+    "name": "Rubião",
+    "workID": "quincas",
+    "work": "Quincas Borba",
+    "role": "Ex-professor que herda fortuna e filosofia",
+    "summary": "Antigo professor do interior, Rubião vê sua vida mudar de forma inesperada ao entrar em um mundo de riqueza e de aparências.",
+    "story": "Cuida do amigo Quincas Borba durante a doença e, com a morte dele, herda uma fortuna por meio do testamento. Instalado no Rio de Janeiro, convive com Cristiano Palha e Sofia, que cultivam sua amizade, e se deixa envolver por relações interessadas. A ingenuidade do protagonista o torna alvo fácil da sociedade que o cerca, e o livro acompanha sua queda com ironia.",
+    "traits": [
+      "Ingênuo",
+      "Afável",
+      "Vulnerável às aparências"
+    ],
+    "relations": [
+      {
+        "characterID": "quincas-borba-filosofo",
+        "label": "Amigo que lhe deixa herança por testamento"
+      },
+      {
+        "characterID": "sofia",
+        "label": "Envolvido com Sofia"
+      },
+      {
+        "characterID": "palha",
+        "label": "Amigo de Cristiano Palha"
+      }
+    ],
+    "imageName": "avatar_rubiao",
+    "hasSpoilers": true
+  },
+  {
+    "id": "quincas-borba-filosofo",
+    "name": "Quincas Borba",
+    "workID": "quincas",
+    "work": "Quincas Borba",
+    "role": "Filósofo, amigo de Rubião e mesmo personagem de Brás Cubas",
+    "summary": "Amigo de Rubião, Quincas Borba é um pensador excêntrico cujas ideias e cujo nome acompanham o protagonista.",
+    "story": "É o mesmo homem que frequentou a juventude de Brás Cubas, agora vivendo em Barbacena e apresentando-se como criador do Humanitismo. Adoece e é cuidado por Rubião, que passa a acompanhá-lo; após sua morte, o testamento deixa ao amigo uma herança inesperada. O cão que leva o nome do filósofo é um dos elementos mais lembrados da obra.",
+    "traits": [
+      "Filosófico",
+      "Excêntrico",
+      "Dependente de cuidados na doença"
+    ],
+    "relations": [
+      {
+        "characterID": "rubiao",
+        "label": "Amigo que cuida dele e o herda"
+      },
+      {
+        "characterID": "quincas-borba-amigo",
+        "label": "Mesma figura da juventude de Brás Cubas"
+      }
+    ],
+    "imageName": null,
+    "hasSpoilers": true
+  },
+  {
+    "id": "sofia",
+    "name": "Sofia",
+    "workID": "quincas",
+    "work": "Quincas Borba",
+    "role": "Esposa de Palha e figura de sedução social",
+    "summary": "Esposa de Cristiano Palha, Sofia é uma mulher bela e hábil nas relações sociais, que ocupa os pensamentos de Rubião.",
+    "story": "Rubião passa a pensar nela desde as primeiras visitas à casa do casal, e a relação entre os dois se faz de aproximações e silêncios. Quando Rubião lhe entrega uma carta com o nome de Carlos Maria, Sofia empalidece, e a cena abre suspeitas que atravessam o resto do romance. Ela reaparece em muitas cenas do romance, em convivência constante com Rubião.",
+    "traits": [
+      "Bela",
+      "Hábil nas relações sociais",
+      "Reservada"
+    ],
+    "relations": [
+      {
+        "characterID": "palha",
+        "label": "Casada com Cristiano Palha"
+      },
+      {
+        "characterID": "rubiao",
+        "label": "Objeto de interesse de Rubião"
+      },
+      {
+        "characterID": "carlos-maria",
+        "label": "Associada a Carlos Maria pela carta"
+      }
+    ],
+    "imageName": null,
+    "hasSpoilers": true
+  },
+  {
+    "id": "palha",
+    "name": "Cristiano Palha",
+    "workID": "quincas",
+    "work": "Quincas Borba",
+    "role": "Amigo de Rubião e marido de Sofia",
+    "summary": "Amigo de Rubião e marido de Sofia, Cristiano Palha é um homem cordial e presente no círculo social do protagonista.",
+    "story": "Palha aparece cedo como amigo de Rubião e lhe oferece pequenos mimos, como um par de chinelos, sinal da convivência entre os dois. Casado com Sofia, faz parte do círculo em que Rubião se deixa envolver. Ao longo do romance, o casal aparece com frequência nas cenas em que Rubião tenta se integrar à sociedade carioca.",
+    "traits": [
+      "Cordial",
+      "Generoso com pequenos presentes",
+      "Presente no círculo social"
+    ],
+    "relations": [
+      {
+        "characterID": "rubiao",
+        "label": "Amigo de Rubião"
+      },
+      {
+        "characterID": "sofia",
+        "label": "Esposa de Palha"
+      }
+    ],
+    "imageName": null,
+    "hasSpoilers": false
+  },
+  {
+    "id": "carlos-maria",
+    "name": "Carlos Maria",
+    "workID": "quincas",
+    "work": "Quincas Borba",
+    "role": "Nome ligado a Sofia e a uma carta",
+    "summary": "Homem cujo nome provoca inquietação em Rubião, Carlos Maria é uma presença indireta na trama, ligada a cartas e a cerimônias públicas.",
+    "story": "Rubião o vê em uma missa fúnebre, e a partir desse encontro seu nome passa a pesar na relação com Sofia. A carta que traz o nome dele provoca uma reação forte na moça, e o protagonista passa a relembrar a cena e a cogitar outras possibilidades. Sua presença nunca ganha contornos completos, e o leitor acompanha a inquietação de Rubião sem conhecer a verdade.",
+    "traits": [
+      "Enigmático",
+      "Presente de forma indireta",
+      "Ligado a suspeitas"
+    ],
+    "relations": [
+      {
+        "characterID": "sofia",
+        "label": "Ligado a Sofia pela carta"
+      },
+      {
+        "characterID": "rubiao",
+        "label": "Inquieta Rubião"
+      }
+    ],
+    "imageName": null,
+    "hasSpoilers": true
+  },
+  {
+    "id": "helena",
+    "name": "Helena",
+    "workID": "helena",
+    "work": "Helena",
+    "role": "Filha natural reconhecida pelo conselheiro Vale",
+    "summary": "Jovem criada longe da família, Helena passa a viver em uma casa abastada e a colocar em xeque as certezas de quem a cerca.",
+    "story": "Educada em um colégio de Botafogo, é reconhecida pelo conselheiro Vale como filha natural e passa a conviver com o irmão, Estácio, e com a tia, Dona Úrsula, após a morte do pai. A recepção é fria, sobretudo por parte de Úrsula, que questiona a legitimidade da moça e a origem de sua mãe. Aos poucos, Helena desperta o interesse de outros personagens, enquanto a dúvida sobre sua origem se impõe como tema central.",
+    "traits": [
+      "Reservada",
+      "Digna",
+      "Alvo de julgamentos da família"
+    ],
+    "relations": [
+      {
+        "characterID": "estacio",
+        "label": "Meio-irmão"
+      },
+      {
+        "characterID": "dona-ursula",
+        "label": "Tia que reprova sua presença"
+      },
+      {
+        "characterID": "luis-mendonca",
+        "label": "Pretendida por Luís Mendonça"
+      },
+      {
+        "characterID": "salvador",
+        "label": "Ligada a Salvador pela origem"
+      }
+    ],
+    "imageName": null,
+    "hasSpoilers": true
+  },
+  {
+    "id": "estacio",
+    "name": "Estácio",
+    "workID": "helena",
+    "work": "Helena",
+    "role": "Filho do conselheiro Vale e meio-irmão de Helena",
+    "summary": "Filho do conselheiro Vale, Estácio vê a rotina da família mudar com a chegada de Helena.",
+    "story": "Vive com a tia, Dona Úrsula, e recebe a irmã recém-reconhecida com atenção, acompanhando de perto as impressões que ela causa na casa. Amigo de Luís Mendonça, que retorna da Europa, observa com interesse a aproximação do amigo a Helena. Em suas reflexões, ele interpreta a conduta da irmã com atenção e com ideias próprias sobre o recato dela.",
+    "traits": [
+      "Atento",
+      "Reservado",
+      "Preso às convenções"
+    ],
+    "relations": [
+      {
+        "characterID": "helena",
+        "label": "Meio-irmão de Helena"
+      },
+      {
+        "characterID": "dona-ursula",
+        "label": "Sobrinho de Dona Úrsula, com quem vive"
+      },
+      {
+        "characterID": "luis-mendonca",
+        "label": "Amigo de Luís Mendonça"
+      }
+    ],
+    "imageName": null,
+    "hasSpoilers": false
+  },
+  {
+    "id": "dona-ursula",
+    "name": "Dona Úrsula",
+    "workID": "helena",
+    "work": "Helena",
+    "role": "Tia solteira que administra a casa",
+    "summary": "Irmã do conselheiro Vale e responsável pela casa da família, Dona Úrsula recebe com forte reprovação a presença de Helena.",
+    "story": "Solteira, vive com o irmão e cuida da casa há muitos anos. Ao saber do reconhecimento de Helena, considera o gesto um ato de usurpação e questiona a origem da moça. Sua reprovação dá o tom de boa parte das tensões domésticas.",
+    "traits": [
+      "Rígida",
+      "Zelosa das aparências",
+      "Dedicada ao irmão"
+    ],
+    "relations": [
+      {
+        "characterID": "estacio",
+        "label": "Tia de Estácio, com quem vive"
+      },
+      {
+        "characterID": "helena",
+        "label": "Tia de Helena, que reprova sua presença"
+      }
+    ],
+    "imageName": null,
+    "hasSpoilers": false
+  },
+  {
+    "id": "luis-mendonca",
+    "name": "Luís Mendonça",
+    "workID": "helena",
+    "work": "Helena",
+    "role": "Amigo de Estácio e pretendente de Helena",
+    "summary": "Amigo de Estácio que volta da Europa, Luís Mendonça se encanta por Helena e passa a cortejá-la com cerimônia.",
+    "story": "Ao ser apresentado a Helena, fica surpreso ao saber que ela é irmã de Estácio e a corteja com cerimônia. Em uma festa, insiste para que ela dance com ele, mas Helena recusa, alegando tontura com a valsa; a cena mostra o interesse dele e a distância da moça. Mendonça insiste mais de uma vez, mas Helena mantém a recusa.",
+    "traits": [
+      "Cortês",
+      "Insistente",
+      "Ligado a Estácio"
+    ],
+    "relations": [
+      {
+        "characterID": "estacio",
+        "label": "Amigo de Estácio"
+      },
+      {
+        "characterID": "helena",
+        "label": "Pretende Helena"
+      }
+    ],
+    "imageName": null,
+    "hasSpoilers": false
+  },
+  {
+    "id": "salvador",
+    "name": "Salvador",
+    "workID": "helena",
+    "work": "Helena",
+    "role": "Homem ligado ao passado de Helena",
+    "summary": "Figura de passado marcado por dificuldades, Salvador surge em cartas e relatos ligados à história de Helena.",
+    "story": "Assina uma carta dirigida a Helena e, em um relato dos capítulos finais, conta a própria trajetória de privações e a relação com Ângela, mãe da moça. Em suas palavras, Helena é sua filha, o que apresenta uma versão diferente da origem reconhecida pelo conselheiro. Sua narração descreve privações e esforços, e nela Helena surge como o motivo de sua perseverança.",
+    "traits": [
+      "Marcado por dificuldades",
+      "Apaixonado",
+      "Reflexivo"
+    ],
+    "relations": [
+      {
+        "characterID": "helena",
+        "label": "Pai de Helena, segundo o próprio relato"
+      }
+    ],
+    "imageName": null,
+    "hasSpoilers": true
+  },
+  {
+    "id": "iaia-garcia",
+    "name": "Iaiá Garcia",
+    "workID": "iaia",
+    "work": "Iaiá Garcia",
+    "role": "Filha de Luís Garcia, menina vivaz",
+    "summary": "Jovem vivaz e travessa, Iaiá cresce ao lado do pai viúvo e observa com curiosidade o mundo adulto ao seu redor.",
+    "story": "Com onze anos, vive com Luís Garcia e conta ao pai as histórias e intrigas do colégio, criando entre os dois um vínculo de afeto. Aos poucos, aproxima-se de Estela, filha do escrevente Antunes, e se vê diante das tensões sociais e afetivas que atravessam o livro. Sua trajetória reflete temas como classe, dever e afeto, que definem a obra.",
+    "traits": [
+      "Vivaz e travessa",
+      "Curiosa",
+      "Afetuosa com o pai"
+    ],
+    "relations": [
+      {
+        "characterID": "luis-garcia",
+        "label": "Filha de Luís Garcia"
+      },
+      {
+        "characterID": "estela",
+        "label": "Aproxima-se de Estela"
+      }
+    ],
+    "imageName": null,
+    "hasSpoilers": false
+  },
+  {
+    "id": "luis-garcia",
+    "name": "Luís Garcia",
+    "workID": "iaia",
+    "work": "Iaiá Garcia",
+    "role": "Pai de Iaiá, viúvo e desiludido",
+    "summary": "Viúvo de temperamento apático e cético, Luís Garcia dedica-se à filha e observa a sociedade com distanciamento.",
+    "story": "A perda da esposa deixou nele uma apatia que se confunde com desilusão, e ele passa as noites dedicado à filha. Procurado por amigos que pedem conselhos, como Valéria, mantém a postura reservada e cética que a experiência lhe deixou. O convívio com a filha é o eixo de seu dia a dia.",
+    "traits": [
+      "Reservado",
+      "Cético",
+      "Dedicado à filha"
+    ],
+    "relations": [
+      {
+        "characterID": "iaia-garcia",
+        "label": "Pai de Iaiá"
+      },
+      {
+        "characterID": "valeria",
+        "label": "Procurado por Valéria para pedir conselhos"
+      }
+    ],
+    "imageName": null,
+    "hasSpoilers": false
+  },
+  {
+    "id": "estela",
+    "name": "Estela",
+    "workID": "iaia",
+    "work": "Iaiá Garcia",
+    "role": "Filha do escrevente Antunes, pretendida por Jorge",
+    "summary": "Moça séria e reservada, Estela desperta a atenção de Jorge e torna-se figura central de uma casa cheia de expectativas.",
+    "story": "Por um período, vive na casa de Valéria, onde se torna companhia constante da viúva; depois retorna à casa do pai, o Sr. Antunes. Sua seriedade intriga Jorge, que se apaixona por ela sem conseguir uma resposta clara. Sua relação com Iaiá e com a família de Valéria compõe um dos fios de afeto e de conveniência do romance.",
+    "traits": [
+      "Séria",
+      "Imperturbável",
+      "Reservada"
+    ],
+    "relations": [
+      {
+        "characterID": "jorge-iaia",
+        "label": "Pretendida por Jorge"
+      },
+      {
+        "characterID": "iaia-garcia",
+        "label": "Amiga de Iaiá"
+      },
+      {
+        "characterID": "valeria",
+        "label": "Companhia constante de Valéria"
+      }
+    ],
+    "imageName": null,
+    "hasSpoilers": false
+  },
+  {
+    "id": "jorge-iaia",
+    "name": "Jorge",
+    "workID": "iaia",
+    "work": "Iaiá Garcia",
+    "role": "Filho de Valéria, apaixonado por Estela",
+    "summary": "Filho de Valéria, Jorge se vê dividido entre as expectativas da mãe e um afeto crescente por outra moça.",
+    "story": "De volta da Faculdade, é pressionado pela mãe a casar-se com Eulália, uma parenta distante. Enquanto isso, apaixona-se por Estela, que vive na mesma casa, e tenta conquistá-la sem clareza sobre a resposta. O conflito entre o dever para com a mãe e a própria vontade move boa parte da trama.",
+    "traits": [
+      "Confiante em si",
+      "Dividido entre dever e afeto",
+      "Ligado à mãe"
+    ],
+    "relations": [
+      {
+        "characterID": "valeria",
+        "label": "Filho de Valéria"
+      },
+      {
+        "characterID": "estela",
+        "label": "Apaixonado por Estela"
+      },
+      {
+        "characterID": "eulalia",
+        "label": "Pretendido pela mãe para casar com Eulália"
+      }
+    ],
+    "imageName": null,
+    "hasSpoilers": false
+  },
+  {
+    "id": "valeria",
+    "name": "Valéria",
+    "workID": "iaia",
+    "work": "Iaiá Garcia",
+    "role": "Viúva, mãe de Jorge e protetora de Estela",
+    "summary": "Viúva que acolhe moças em sua casa, Valéria tem planos definidos para o futuro do filho.",
+    "story": "Escreve a Luís Garcia pedindo conselhos e mantém em sua casa jovens como Estela. Para casar Jorge com Eulália, insiste com o filho e obtém dele uma resposta condicional, o que mostra sua habilidade em conduzir as vontades alheias. Sua atuação deixa clara a força das conveniências sociais na família.",
+    "traits": [
+      "Persuasiva",
+      "Calculista",
+      "Protetora do filho"
+    ],
+    "relations": [
+      {
+        "characterID": "jorge-iaia",
+        "label": "Mãe de Jorge"
+      },
+      {
+        "characterID": "eulalia",
+        "label": "Quer Eulália como esposa do filho"
+      },
+      {
+        "characterID": "estela",
+        "label": "Acolhe Estela em sua casa"
+      },
+      {
+        "characterID": "luis-garcia",
+        "label": "Recorre a Luís Garcia"
+      }
+    ],
+    "imageName": null,
+    "hasSpoilers": false
+  },
+  {
+    "id": "eulalia",
+    "name": "Eulália",
+    "workID": "iaia",
+    "work": "Iaiá Garcia",
+    "role": "Parenta distante escolhida para casar com Jorge",
+    "summary": "Parenta distante de Jorge, Eulália é uma moça sensata e sem grandes vaidades, escolhida pela família para um casamento.",
+    "story": "Valéria a escolhe para ser esposa de Jorge, embora ela não pareça ansiosa por essa união. Descrita como uma jovem sem ilusões nem vaidades, Eulália representa o peso das alianças familiares e das expectativas de posição social. O narrador brinca com sua idade: dezenove anos na certidão e trinta no espírito.",
+    "traits": [
+      "Sensata",
+      "Sem ilusões",
+      "Reservada"
+    ],
+    "relations": [
+      {
+        "characterID": "jorge-iaia",
+        "label": "Pretendida por Jorge"
+      },
+      {
+        "characterID": "valeria",
+        "label": "Escolhida por Valéria"
+      }
+    ],
+    "imageName": null,
+    "hasSpoilers": false
+  },
+  {
+    "id": "paulo",
+    "name": "Paulo",
+    "workID": "esau",
+    "work": "Esaú e Jacó",
+    "role": "Gêmeo de Pedro e filho de Natividade",
+    "summary": "Um dos gêmeos que atravessam o livro, Paulo vive em meio às rivalidades familiares e às mudanças políticas do país.",
+    "story": "Paulo passa a fazer oposição ao governo, enquanto Pedro modera o tom e acaba aceitando o regime republicano, em um período de transição da Monarquia para a República. Os dois irmãos disputam a atenção de Flora e vivem um afastamento crescente, que a família acompanha de perto. Ao longo do livro, aparece em cenas de festa e de cerimônia pública, ao lado do irmão.",
+    "traits": [
+      "Combativo",
+      "Ligado à política",
+      "Rival do irmão"
+    ],
+    "relations": [
+      {
+        "characterID": "pedro",
+        "label": "Irmão gêmeo e rival"
+      },
+      {
+        "characterID": "flora",
+        "label": "Disputa Flora com o irmão"
+      },
+      {
+        "characterID": "natividade",
+        "label": "Filho de Natividade"
+      }
+    ],
+    "imageName": null,
+    "hasSpoilers": false
+  },
+  {
+    "id": "pedro",
+    "name": "Pedro",
+    "workID": "esau",
+    "work": "Esaú e Jacó",
+    "role": "Gêmeo de Paulo, de posição mais moderada",
+    "summary": "Gêmeo de Paulo, Pedro cresce ao lado do irmão em meio a rivalidades familiares e às transformações políticas do país.",
+    "story": "Ao contrário de Paulo, modera o tom de suas posições e acaba aceitando o regime republicano, tema de tantas desavenças na família. Também disputa a atenção de Flora, e a rivalidade com o irmão se mistura às escolhas políticas e afetivas que o romance acompanha. Em cerimônias públicas, aparece ao lado do irmão e da mãe, Natividade.",
+    "traits": [
+      "Moderado",
+      "Ponderado",
+      "Rival do irmão"
+    ],
+    "relations": [
+      {
+        "characterID": "paulo",
+        "label": "Irmão gêmeo"
+      },
+      {
+        "characterID": "flora",
+        "label": "Disputa Flora com Paulo"
+      },
+      {
+        "characterID": "natividade",
+        "label": "Filho de Natividade"
+      }
+    ],
+    "imageName": null,
+    "hasSpoilers": false
+  },
+  {
+    "id": "flora",
+    "name": "Flora",
+    "workID": "esau",
+    "work": "Esaú e Jacó",
+    "role": "Filha de Batista, disputada pelos gêmeos",
+    "summary": "Filha de Batista, Flora é uma jovem encantadora que desperta a admiração da família e a disputa dos gêmeos.",
+    "story": "Flora torna-se o centro da rivalidade entre Paulo e Pedro, e a família acompanha com atenção as escolhas que ela faz. Natividade e Perpétua se encantam com a moça, e sua presença mostra como o amor e as ambições se entrelaçam com as mudanças políticas do país. Em um baile, acompanha os pais e recebe a atenção de Paulo, que também está presente.",
+    "traits": [
+      "Encantadora",
+      "Obediente à família",
+      "Cercada de admiradores"
+    ],
+    "relations": [
+      {
+        "characterID": "paulo",
+        "label": "Disputada por Paulo"
+      },
+      {
+        "characterID": "pedro",
+        "label": "Disputada por Pedro"
+      },
+      {
+        "characterID": "batista",
+        "label": "Filha de Batista"
+      },
+      {
+        "characterID": "natividade",
+        "label": "Admirada por Natividade"
+      },
+      {
+        "characterID": "perpetua",
+        "label": "Admirada por Perpétua"
+      }
+    ],
+    "imageName": null,
+    "hasSpoilers": false
+  },
+  {
+    "id": "natividade",
+    "name": "Natividade",
+    "workID": "esau",
+    "work": "Esaú e Jacó",
+    "role": "Mãe dos gêmeos",
+    "summary": "Mãe de Paulo e Pedro, Natividade acompanha de perto a vida dos filhos e as mudanças do país.",
+    "story": "Natividade anda em companhia de Perpétua e acompanha os filhos em momentos públicos. Em uma sessão na Câmara a que os gêmeos comparecem, deseja que o conselheiro Aires também esteja presente, mostrando o quanto a família se interessa pelos acontecimentos. Sua presença é constante nas cenas da casa, ao lado de Perpétua.",
+    "traits": [
+      "Atenta aos filhos",
+      "Presente em cerimônias públicas",
+      "Próxima de Perpétua"
+    ],
+    "relations": [
+      {
+        "characterID": "paulo",
+        "label": "Mãe de Paulo"
+      },
+      {
+        "characterID": "pedro",
+        "label": "Mãe de Pedro"
+      },
+      {
+        "characterID": "perpetua",
+        "label": "Companheira de Perpétua"
+      },
+      {
+        "characterID": "flora",
+        "label": "Encanta-se com Flora"
+      }
+    ],
+    "imageName": null,
+    "hasSpoilers": false
+  },
+  {
+    "id": "perpetua",
+    "name": "Perpétua",
+    "workID": "esau",
+    "work": "Esaú e Jacó",
+    "role": "Companheira de Natividade e figura de intuição",
+    "summary": "Companheira de Natividade, Perpétua tem intuições e uma fé que influenciam a família, e participa de decisões que marcam os gêmeos.",
+    "story": "Ao rezar durante a missa, tem a inspiração de nomes que a família aceita para os gêmeos, o que mostra a presença da fé em sua vida. Ao lado de Natividade, acompanha a vida dos meninos e se encanta com Flora. Os pais concordam com a sugestão, mostrando como ela é ouvida na família.",
+    "traits": [
+      "Devota",
+      "Intuitiva",
+      "Próxima de Natividade"
+    ],
+    "relations": [
+      {
+        "characterID": "natividade",
+        "label": "Companheira de Natividade"
+      },
+      {
+        "characterID": "pedro",
+        "label": "Sugere o nome de Pedro"
+      },
+      {
+        "characterID": "paulo",
+        "label": "Sugere o nome de Paulo"
+      },
+      {
+        "characterID": "flora",
+        "label": "Admira Flora"
+      }
+    ],
+    "imageName": null,
+    "hasSpoilers": false
+  },
+  {
+    "id": "batista",
+    "name": "Batista",
+    "workID": "esau",
+    "work": "Esaú e Jacó",
+    "role": "Pai de Flora",
+    "summary": "Pai de Flora, Batista é um homem de família que acompanha a mulher e a filha em compromissos sociais.",
+    "story": "Ao lado da mulher e da filha, participa de eventos da cidade, como um baile em que Paulo também está presente. Sua presença discreta faz parte do cotidiano da família de Flora, que se cruza com a dos gêmeos. O narrador o descreve como pai de família antes de tudo, o que orienta suas escolhas sociais.",
+    "traits": [
+      "Zeloso com a família",
+      "Discreto",
+      "Presente em eventos sociais"
+    ],
+    "relations": [
+      {
+        "characterID": "flora",
+        "label": "Pai de Flora"
+      },
+      {
+        "characterID": "paulo",
+        "label": "Encontra Paulo em eventos sociais"
+      }
+    ],
+    "imageName": null,
+    "hasSpoilers": false
+  },
+  {
+    "id": "custodio",
+    "name": "Custódio",
+    "workID": "esau",
+    "work": "Esaú e Jacó",
+    "role": "Dono de confeitaria, cuja tabuleta ganha destaque no livro",
+    "summary": "Dono de uma confeitaria na cidade, Custódio aparece em cenas ligadas à tabuleta de sua loja.",
+    "story": "Custódio é dono de uma confeitaria cuja tabuleta, que traz a palavra Império, é pintada e comentada ao longo da narrativa. A tabuleta é tão presente na vida da casa que parece fazer parte da própria fachada. O narrador compara a tabuleta a outras obras antigas da cidade, com um tom de ironia.",
+    "traits": [
+      "Ligado à vida comercial da cidade",
+      "Discreto na narrativa",
+      "Associado à tabuleta da loja"
+    ],
+    "relations": [],
+    "imageName": null,
+    "hasSpoilers": false
+  },
+  {
+    "id": "aires",
+    "name": "Conselheiro Aires",
+    "workID": "memorial",
+    "work": "Memorial de Aires",
+    "role": "Diplomata aposentado e narrador do diário",
+    "summary": "Ex-diplomata que escreve um diário em que observa a amizade, a velhice e a passagem do tempo.",
+    "story": "Aires registra em seu diário as visitas e as conversas com Fidélia, Tristão, Dona Carmo e o desembargador Campos. Sua visão contemplativa do tempo e da velhice se mistura às lembranças da carreira diplomática. Ele também aparece em Esaú e Jacó, o que o liga a outra obra de Machado.",
+    "traits": [
+      "Reflexivo",
+      "Afável",
+      "Observador"
+    ],
+    "relations": [
+      {
+        "characterID": "fidelia",
+        "label": "Amigo de Fidélia"
+      },
+      {
+        "characterID": "dona-carmo",
+        "label": "Amigo de Dona Carmo"
+      },
+      {
+        "characterID": "tristao",
+        "label": "Observa Tristão"
+      },
+      {
+        "characterID": "campos",
+        "label": "Conhecido de Campos"
+      }
+    ],
+    "imageName": null,
+    "hasSpoilers": false
+  },
+  {
+    "id": "fidelia",
+    "name": "Fidélia",
+    "workID": "memorial",
+    "work": "Memorial de Aires",
+    "role": "Viúva sensível à música e às artes",
+    "summary": "Viúva de beleza e sensibilidade, Fidélia é uma das figuras centrais dos encontros registrados no diário.",
+    "story": "Toca com delicadeza em reuniões de amigos e tem interesse por ideias e pelas artes, o que a aproxima de Dona Carmo e de Tristão. Aires a observa com atenção, e a viuvez de Fidélia acompanha suas reflexões sobre a idade, o casamento e a amizade. Em uma reunião, recusa com modéstia o pedido para tocar e acaba cedendo a um trecho de Schumann.",
+    "traits": [
+      "Sensível à música",
+      "Modesta",
+      "Interessada em artes e ideias"
+    ],
+    "relations": [
+      {
+        "characterID": "aires",
+        "label": "Observada por Aires"
+      },
+      {
+        "characterID": "dona-carmo",
+        "label": "Muito próxima de Dona Carmo"
+      },
+      {
+        "characterID": "tristao",
+        "label": "Convive com Tristão"
+      }
+    ],
+    "imageName": null,
+    "hasSpoilers": false
+  },
+  {
+    "id": "tristao",
+    "name": "Tristão",
+    "workID": "memorial",
+    "work": "Memorial de Aires",
+    "role": "Jovem do círculo de Fidélia e de Dona Carmo",
+    "summary": "Jovem do círculo de amigos de Aires, Tristão aparece em viagens, conversas e encontros ao lado de Fidélia.",
+    "story": "Dona Carmo demonstra carinho por ele e fala com Aires a seu respeito, enquanto Tristão participa de viagens em companhia de Campos. Sua presença acrescenta à trama de amizade e afeto que cerca Fidélia. Aires o menciona com frequência nas conversas em que também fala de Fidélia.",
+    "traits": [
+      "Jovem",
+      "Querido por Dona Carmo",
+      "Participativo"
+    ],
+    "relations": [
+      {
+        "characterID": "fidelia",
+        "label": "Convive com Fidélia"
+      },
+      {
+        "characterID": "dona-carmo",
+        "label": "Querido por Dona Carmo"
+      },
+      {
+        "characterID": "campos",
+        "label": "Viaja com Campos"
+      },
+      {
+        "characterID": "aires",
+        "label": "Assunto das conversas com Aires"
+      }
+    ],
+    "imageName": null,
+    "hasSpoilers": false
+  },
+  {
+    "id": "dona-carmo",
+    "name": "Dona Carmo",
+    "workID": "memorial",
+    "work": "Memorial de Aires",
+    "role": "Amiga de Aires e esposa do desembargador Campos",
+    "summary": "Amiga de Aires, Dona Carmo é uma senhora de riso franco e trato simpático, sempre presente nas visitas registradas no diário.",
+    "story": "Recebe Aires com alegria e franqueza, conversa com ele sobre Fidélia e Tristão e se aproxima das moças com facilidade. Aires observa que ela parece irmã das jovens da casa, tal a naturalidade com que se faz moça com elas. Ela recebe visitas com regularidade, e Aires toma conhecimento delas pelas conversas com os amigos.",
+    "traits": [
+      "Franca",
+      "Bem-humorada",
+      "Afável com os jovens"
+    ],
+    "relations": [
+      {
+        "characterID": "aires",
+        "label": "Amiga de Aires"
+      },
+      {
+        "characterID": "campos",
+        "label": "Casada com Campos"
+      },
+      {
+        "characterID": "fidelia",
+        "label": "Muito próxima de Fidélia"
+      },
+      {
+        "characterID": "tristao",
+        "label": "Demonstra carinho por Tristão"
+      }
+    ],
+    "imageName": null,
+    "hasSpoilers": false
+  },
+  {
+    "id": "campos",
+    "name": "Campos",
+    "workID": "memorial",
+    "work": "Memorial de Aires",
+    "role": "Desembargador e marido de Dona Carmo",
+    "summary": "Desembargador e marido de Dona Carmo, Campos participa do círculo de amigos de Aires e das viagens do grupo.",
+    "story": "Acompanha Tristão em viagens e está presente nas reuniões em que Aires encontra os amigos. Conhecido de longa data de Aires e da família, é uma presença discreta, mas constante, no cenário doméstico que o diário registra. Ele conhece a família há muitos anos, o que o torna alguém capaz de falar sobre o caráter de seus amigos.",
+    "traits": [
+      "Discreto",
+      "Ligado ao círculo de amigos",
+      "Afeito às viagens"
+    ],
+    "relations": [
+      {
+        "characterID": "dona-carmo",
+        "label": "Marido de Dona Carmo"
+      },
+      {
+        "characterID": "tristao",
+        "label": "Viaja com Tristão"
+      },
+      {
+        "characterID": "aires",
+        "label": "Conhecido de Aires"
+      }
+    ],
+    "imageName": null,
+    "hasSpoilers": false
+  },
+  {
+    "id": "conego-narrador",
+    "name": "Cônego (narrador)",
+    "workID": "casa-velha",
+    "work": "Casa Velha",
+    "role": "Velho cônego da Capela Imperial e narrador",
+    "summary": "Velho cônego da Capela Imperial, narra as pesquisas que o levaram a uma casa da cidade e às pessoas que a habitam.",
+    "story": "Decidido a escrever a história do reinado de Pedro I, procura documentos antigos guardados em uma casa cujo antigo dono fora ministro de Estado. Para consultá-los, depende da permissão da viúva que governa a casa, e o padre Mascarenhas faz a intermediação. Assim, a pesquisa histórica se mistura à convivência com Félix, Lalau e os demais moradores.",
+    "traits": [
+      "Erudito",
+      "Observador",
+      "Curioso"
+    ],
+    "relations": [
+      {
+        "characterID": "dona-antonia",
+        "label": "Pede permissão a D. Antônia"
+      },
+      {
+        "characterID": "padre-mascarenhas",
+        "label": "Recebe a intermediação de Mascarenhas"
+      },
+      {
+        "characterID": "felix-casa-velha",
+        "label": "Convive com Félix"
+      },
+      {
+        "characterID": "lalau",
+        "label": "Observa Lalau"
+      }
+    ],
+    "imageName": null,
+    "hasSpoilers": false
+  },
+  {
+    "id": "felix-casa-velha",
+    "name": "Félix",
+    "workID": "casa-velha",
+    "work": "Casa Velha",
+    "role": "Filho de D. Antônia, apaixonado por Lalau",
+    "summary": "Rapaz de fisionomia meiga e franca, Félix é o filho da dona da casa e vive entre os estudos e o afeto por Lalau.",
+    "story": "Acompanha em parte o trabalho do cônego, mas se divide entre a pesquisa e a convivência com Lalau, por quem sente afeição. Quando surgem outros pretendentes para a moça, como Vitorino, ele vê nessas propostas uma manobra para separá-los. Outras pessoas também são cogitadas para o futuro da moça.",
+    "traits": [
+      "Meigo",
+      "Franco",
+      "Apaixonado"
+    ],
+    "relations": [
+      {
+        "characterID": "lalau",
+        "label": "Apaixonado por Lalau"
+      },
+      {
+        "characterID": "dona-antonia",
+        "label": "Filho de D. Antônia"
+      },
+      {
+        "characterID": "conego-narrador",
+        "label": "Acompanha o trabalho do cônego"
+      },
+      {
+        "characterID": "vitorino",
+        "label": "Desconfia de Vitorino como pretendente rival"
+      }
+    ],
+    "imageName": null,
+    "hasSpoilers": false
+  },
+  {
+    "id": "lalau",
+    "name": "Lalau",
+    "workID": "casa-velha",
+    "work": "Casa Velha",
+    "role": "Moça da casa, sobrinha de Mafalda e amada por Félix",
+    "summary": "Jovem de boa educação que vive na casa de D. Antônia, Lalau é alvo de afeições e de planos alheios.",
+    "story": "Lalau é sobrinha de Mafalda e chega à casa com a educação esmerada que a família valoriza. Seu nome desperta a atenção de Félix, e as conversas sobre possíveis pretendentes, como Vitorino, dão tensão ao vínculo entre os dois. Lalau reage com espanto a algumas observações do cônego, mostrando uma moça espontânea diante das decisões dos adultos.",
+    "traits": [
+      "Espontânea",
+      "Alvo de planos alheios",
+      "Bem-educada"
+    ],
+    "relations": [
+      {
+        "characterID": "felix-casa-velha",
+        "label": "Por quem Félix é apaixonado"
+      },
+      {
+        "characterID": "mafalda",
+        "label": "Sobrinha de Mafalda"
+      },
+      {
+        "characterID": "vitorino",
+        "label": "Pretendente proposto a Lalau"
+      },
+      {
+        "characterID": "dona-antonia",
+        "label": "Mora sob os cuidados de D. Antônia"
+      }
+    ],
+    "imageName": null,
+    "hasSpoilers": false
+  },
+  {
+    "id": "dona-antonia",
+    "name": "Dona Antônia",
+    "workID": "casa-velha",
+    "work": "Casa Velha",
+    "role": "Viúva, dona da casa e mãe de Félix",
+    "summary": "Viúva que governa a casa com discrição e justiça, D. Antônia é a autoridade de um pequeno mundo doméstico.",
+    "story": "No início, recusa ao cônego o acesso aos papéis guardados na casa, cedendo apenas à insistência do padre Mascarenhas. Mãe de Félix, zela pela ordem da casa e pelos jovens que vivem sob seu teto, e também pensa em casamentos para eles. Governa seu pequeno mundo com discrição, brandura e justiça, como observa o narrador.",
+    "traits": [
+      "Discreta",
+      "Justa",
+      "Severa com a ordem da casa"
+    ],
+    "relations": [
+      {
+        "characterID": "felix-casa-velha",
+        "label": "Mãe de Félix"
+      },
+      {
+        "characterID": "lalau",
+        "label": "Responsável por Lalau na casa"
+      },
+      {
+        "characterID": "conego-narrador",
+        "label": "Concede ao cônego o acesso aos papéis"
+      },
+      {
+        "characterID": "padre-mascarenhas",
+        "label": "Pressionada pelo padre a conceder a permissão"
+      },
+      {
+        "characterID": "mafalda",
+        "label": "Amiga da família"
+      }
+    ],
+    "imageName": null,
+    "hasSpoilers": false
+  },
+  {
+    "id": "padre-mascarenhas",
+    "name": "Padre Mascarenhas",
+    "workID": "casa-velha",
+    "work": "Casa Velha",
+    "role": "Padre da casa e intermediário do cônego",
+    "summary": "Padre contratado para rezar missas e confessar na casa, Mascarenhas faz a ponte entre o cônego e a família.",
+    "story": "Procurado pelo cônego, insiste junto à viúva até obter a permissão para consultar os papéis. Como padre contratado para as missas dominicais e as confissões da quaresma, circula pela vida religiosa da casa. Sua mediação é o caminho que o cônego encontra para chegar aos papéis.",
+    "traits": [
+      "Persuasivo",
+      "Prestativo",
+      "Ligado às funções religiosas"
+    ],
+    "relations": [
+      {
+        "characterID": "conego-narrador",
+        "label": "Ajuda o cônego"
+      },
+      {
+        "characterID": "dona-antonia",
+        "label": "Intercede junto a D. Antônia"
+      }
+    ],
+    "imageName": null,
+    "hasSpoilers": false
+  },
+  {
+    "id": "mafalda",
+    "name": "Mafalda",
+    "workID": "casa-velha",
+    "work": "Casa Velha",
+    "role": "Tia de Lalau e amiga da família",
+    "summary": "Amiga da família de D. Antônia e tia de Lalau, Mafalda acompanha a sobrinha em compromissos religiosos e sociais.",
+    "story": "Vai buscar Lalau para as novenas da Glória, e as duas circulam pelos compromissos devotos da cidade. Sua presença mostra como as moças da época eram acompanhadas pelos parentes em suas saídas. Ela aparece em companhia de outras senhoras e recebe o narrador na sala principal da casa.",
+    "traits": [
+      "Devota",
+      "Atenta às conveniências",
+      "Sociável"
+    ],
+    "relations": [
+      {
+        "characterID": "lalau",
+        "label": "Tia de Lalau"
+      },
+      {
+        "characterID": "dona-antonia",
+        "label": "Amiga da família de D. Antônia"
+      }
+    ],
+    "imageName": null,
+    "hasSpoilers": false
+  },
+  {
+    "id": "vitorino",
+    "name": "Vitorino",
+    "workID": "casa-velha",
+    "work": "Casa Velha",
+    "role": "Pretendente proposto a Lalau",
+    "summary": "Filho de um artesão que conserta carruagens, Vitorino é apresentado como possível pretendente de Lalau.",
+    "story": "A possibilidade de um casamento com Lalau é levantada nas conversas da casa, e Félix a enxerga como uma tentativa de afastá-lo da moça. O cônego, que não o conhece, ouve falar dele sem saber muito mais. O narrador, por sua vez, admite não conhecê-lo.",
+    "traits": [
+      "Filho de artesão",
+      "Pouco conhecido do cônego",
+      "Apresentado como candidato"
+    ],
+    "relations": [
+      {
+        "characterID": "lalau",
+        "label": "Pretendente proposto a Lalau"
+      },
+      {
+        "characterID": "felix-casa-velha",
+        "label": "Visto por Félix como rival"
+      }
+    ],
+    "imageName": null,
+    "hasSpoilers": false
+  },
+  {
+    "id": "felix-ressurreicao",
+    "name": "Félix",
+    "workID": "ressurreicao",
+    "work": "Ressurreição",
+    "role": "Protagonista, cético quanto ao amor",
+    "summary": "Protagonista do romance, Félix leva uma vida de salões e relações sociais e observa o amor com desconfiança.",
+    "story": "Entre visitas e conversas sociais, Félix se envolve com Raquel, filha de um coronel, e acompanha de perto a amizade com Viana. Ao mesmo tempo, aproxima-se de Lívia, irmã do amigo, e reflete sobre a sinceridade de suas amizades. A obra acompanha suas dúvidas sobre o amor, expressas em conversas e em encontros sociais.",
+    "traits": [
+      "Cético quanto ao amor",
+      "Sociável",
+      "Observador"
+    ],
+    "relations": [
+      {
+        "characterID": "viana",
+        "label": "Amigo de Viana"
+      },
+      {
+        "characterID": "livia",
+        "label": "Aproxima-se de Lívia"
+      },
+      {
+        "characterID": "raquel",
+        "label": "Envolvido com Raquel"
+      }
+    ],
+    "imageName": null,
+    "hasSpoilers": false
+  },
+  {
+    "id": "livia",
+    "name": "Lívia",
+    "workID": "ressurreicao",
+    "work": "Ressurreição",
+    "role": "Viúva, irmã de Viana",
+    "summary": "Viúva e irmã de Viana, Lívia admira Félix e desperta nele uma curiosidade que mistura afeto e dúvida.",
+    "story": "Viana a apresenta a Félix como alguém que o admira e que não o via havia algum tempo. A relação entre os dois se desenrola entre a estima e a dúvida, em um ambiente de salões e encontros na casa do coronel. O irmão, Viana, é quem a apresenta e cria o cenário para o reencontro.",
+    "traits": [
+      "Viúva",
+      "Admiradora de Félix",
+      "Próxima do irmão"
+    ],
+    "relations": [
+      {
+        "characterID": "felix-ressurreicao",
+        "label": "Admira Félix"
+      },
+      {
+        "characterID": "viana",
+        "label": "Irmã de Viana"
+      }
+    ],
+    "imageName": null,
+    "hasSpoilers": false
+  },
+  {
+    "id": "viana",
+    "name": "Viana",
+    "workID": "ressurreicao",
+    "work": "Ressurreição",
+    "role": "Amigo de Félix e irmão de Lívia",
+    "summary": "Amigo de Félix e irmão de Lívia, Viana faz a ponte entre o protagonista e a família.",
+    "story": "É amigo de Félix e irmão de Lívia, e serve de ponte para que o protagonista conheça a família. Félix, porém, não se ilude quanto à estima de Viana e lhe dá um valor limitado, o que mostra a reserva com que ele enxerga até os amigos. Ao falar da irmã, o próprio Viana a apresenta como alguém que admira o amigo.",
+    "traits": [
+      "Sociável",
+      "Ligado à irmã",
+      "Alvo de reservas de Félix"
+    ],
+    "relations": [
+      {
+        "characterID": "felix-ressurreicao",
+        "label": "Amigo de Félix"
+      },
+      {
+        "characterID": "livia",
+        "label": "Irmão de Lívia"
+      }
+    ],
+    "imageName": null,
+    "hasSpoilers": false
+  },
+  {
+    "id": "raquel",
+    "name": "Raquel",
+    "workID": "ressurreicao",
+    "work": "Ressurreição",
+    "role": "Filha de um coronel, jovem pretendida por Félix",
+    "summary": "Filha de um coronel, Raquel é uma jovem de dezessete anos que chama a atenção de Félix.",
+    "story": "Félix vai buscá-la e logo passa a cortejá-la, até que ela aceita um convite e os dois se aproximam. Descrita como uma moça de aparência delicada, Raquel quer parecer mulher madura, e sua presença ajuda a mostrar as hesitações de Félix diante do amor. A aparência e o modo de falar dela são descritos com atenção pelo narrador.",
+    "traits": [
+      "Delicada",
+      "Quer parecer mulher madura",
+      "Atraente"
+    ],
+    "relations": [
+      {
+        "characterID": "felix-ressurreicao",
+        "label": "Envolvida com Félix"
+      }
+    ],
+    "imageName": null,
+    "hasSpoilers": false
+  },
+  {
+    "id": "estevao",
+    "name": "Estevão",
+    "workID": "mao-e-luva",
+    "work": "A Mão e a Luva",
+    "role": "Acadêmico apaixonado por Guiomar",
+    "summary": "Acadêmico de temperamento romântico, Estevão vive um amor intenso por Guiomar, em contraste com o modo de amar de outros personagens.",
+    "story": "Amigo de Luís Alves, é apaixonado por Guiomar, e o relacionamento dos dois se faz de gestos discretos e encontros espaçados. Seu amor é descrito como extático e romanesco, o que o diferencia dos pretendentes mais práticos. A angústia de vê-la diante de outras escolhas faz parte do arco emocional do romance.",
+    "traits": [
+      "Romântico",
+      "Apaixonado",
+      "Sensível"
+    ],
+    "relations": [
+      {
+        "characterID": "guiomar",
+        "label": "Apaixonado por Guiomar"
+      },
+      {
+        "characterID": "luis-alves",
+        "label": "Amigo de Luís Alves"
+      }
+    ],
+    "imageName": null,
+    "hasSpoilers": false
+  },
+  {
+    "id": "guiomar",
+    "name": "Guiomar",
+    "workID": "mao-e-luva",
+    "work": "A Mão e a Luva",
+    "role": "Moça delicada, disputada por pretendentes",
+    "summary": "Moça delicada e inteligente, Guiomar é disputada por pretendentes em uma sociedade que valoriza os casamentos de conveniência.",
+    "story": "Deixa o colégio a convite da baronesa, sua madrinha, e passa a frequentar a sociedade da cidade. A mãe, viúva, deseja vê-la bem casada e prendada, e Guiomar se vê pedida em casamento por Luís Alves, enquanto o coração se inclina para Jorge. A escolha entre o interesse e o afeto é o eixo do romance.",
+    "traits": [
+      "Delicada",
+      "Inteligente",
+      "Galante"
+    ],
+    "relations": [
+      {
+        "characterID": "estevao",
+        "label": "Amada por Estevão"
+      },
+      {
+        "characterID": "luis-alves",
+        "label": "Pedida em casamento por Luís Alves"
+      },
+      {
+        "characterID": "jorge-mao-e-luva",
+        "label": "Inclinada a Jorge"
+      },
+      {
+        "characterID": "mrs-oswald",
+        "label": "Convive com Mrs. Oswald"
+      }
+    ],
+    "imageName": null,
+    "hasSpoilers": false
+  },
+  {
+    "id": "luis-alves",
+    "name": "Luís Alves",
+    "workID": "mao-e-luva",
+    "work": "A Mão e a Luva",
+    "role": "Bacharel, amigo de Estevão e pretendente de Guiomar",
+    "summary": "Bacharel e amigo de Estevão, Luís Alves é um pretendente sensato e formal à mão de Guiomar.",
+    "story": "Amigo de Estevão e frequentador da casa da baronesa, Luís Alves faz um pedido formal de casamento a Guiomar. Diante da escolha entre ele e Jorge, a moça precisa decidir, e a figura de Luís Alves representa o amor sensato e de conveniência que contrasta com o romantismo de Estevão. Ao evitar falar de Guiomar com Estevão, mostra cuidado com a amizade.",
+    "traits": [
+      "Sensato",
+      "Formal",
+      "Respeitável"
+    ],
+    "relations": [
+      {
+        "characterID": "estevao",
+        "label": "Amigo de Estevão"
+      },
+      {
+        "characterID": "guiomar",
+        "label": "Pede Guiomar em casamento"
+      },
+      {
+        "characterID": "jorge-mao-e-luva",
+        "label": "Concorre com Jorge pelo coração de Guiomar"
+      }
+    ],
+    "imageName": null,
+    "hasSpoilers": false
+  },
+  {
+    "id": "jorge-mao-e-luva",
+    "name": "Jorge",
+    "workID": "mao-e-luva",
+    "work": "A Mão e a Luva",
+    "role": "Pretendente vaidoso de Guiomar",
+    "summary": "Rapaz vaidoso e confiante, Jorge disputa com Luís Alves a atenção de Guiomar.",
+    "story": "Tem cerca de vinte e cinco anos, confia muito em si e tem maneiras afetadas, o que o narrador comenta com ironia. Quando Luís Alves faz seu pedido formal, o coração de Guiomar se inclina para Jorge, e a rivalidade entre os dois pretendentes se torna o centro da intriga. Confiante em si, não teme o rival e se mostra seguro de seu lugar.",
+    "traits": [
+      "Vaidoso",
+      "Afetado",
+      "Confiante em si"
+    ],
+    "relations": [
+      {
+        "characterID": "guiomar",
+        "label": "Pretende Guiomar"
+      },
+      {
+        "characterID": "luis-alves",
+        "label": "Rival de Luís Alves"
+      }
+    ],
+    "imageName": null,
+    "hasSpoilers": true
+  },
+  {
+    "id": "mrs-oswald",
+    "name": "Mrs. Oswald",
+    "workID": "mao-e-luva",
+    "work": "A Mão e a Luva",
+    "role": "Dama de companhia da baronesa",
+    "summary": "Dama de companhia da baronesa, Mrs. Oswald é uma figura educada e atenta ao ambiente social em que Guiomar vive.",
+    "story": "Inglesa de meia-idade, alta e magra, circula com a baronesa pelos ambientes da sociedade carioca e tem contato constante com Guiomar. Sua posição de companhia e de observadora atenta permite ao narrador mostrar os bastidores das relações entre pretendentes e famílias. Ela aparece em cenas de conversa e de encontros sociais, em que a relação entre Guiomar e os pretendentes se desenvolve.",
+    "traits": [
+      "Elegante",
+      "Observadora",
+      "Ligada à baronesa"
+    ],
+    "relations": [
+      {
+        "characterID": "guiomar",
+        "label": "Convive com Guiomar"
+      }
+    ],
+    "imageName": null,
+    "hasSpoilers": false
+  }
+]

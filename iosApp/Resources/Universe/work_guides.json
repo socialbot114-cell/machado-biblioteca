@@ -1,0 +1,302 @@
+[
+  {
+    "workID": "dom",
+    "synopsis": "Bento Santiago, já velho e recolhido ao Engenho Novo, decide reconstruir a própria vida para entender o que se perdeu no caminho. Da promessa feita pela mãe, que o destinava ao seminário, até o casamento com Capitu, ele revisita um amor de infância marcado por ciúmes crescentes.",
+    "themes": ["ciúme", "memória e lembrança", "dúvida e ambiguidade", "ascensão social"],
+    "narrator": "Primeira pessoa; narrador não confiável que reconstrói o passado a partir da velhice, selecionando o que conta.",
+    "setting": "Rio de Janeiro do Segundo Reinado, com a narração feita no bairro do Engenho Novo",
+    "whyRead": "Um dos romances mais conhecidos de Machado e um convite a ler com desconfiança. A cada capítulo o narrador oferece pistas e pede a confiança do leitor, e é justamente aí que a história fica interessante.",
+    "readingTip": "Observe o que o narrador afirma com certeza e o que apenas insinua. A diferença entre as duas coisas é onde mora a dúvida do livro.",
+    "difficulty": "Média"
+  },
+  {
+    "workID": "brascubas",
+    "synopsis": "Brás Cubas, já morto, resolve contar a própria vida, do nascimento às relações amorosas, políticas e sociais que acumulou no Rio de Janeiro. A narração avança sem pressa, em capítulos curtos e cheios de digressões que zombam das convenções da época e do próprio narrador.",
+    "themes": ["vaidade e egoísmo", "morte e finitude", "ironia e humor", "pessimismo"],
+    "narrator": "Primeira pessoa; um defunto que conversa diretamente com o leitor e interrompe a história com digressões.",
+    "setting": "Rio de Janeiro do século XIX, na elite do Segundo Reinado",
+    "whyRead": "Um marco do realismo brasileiro, com humor afiado e um narrador que não poupa nem a si mesmo. Os capítulos curtos tornam a leitura ágil, mesmo quando as ideias ficam densas.",
+    "readingTip": "Leia as digressões como parte da história: é nelas que o narrador revela a visão de mundo que organiza o livro.",
+    "difficulty": "Média"
+  },
+  {
+    "workID": "quincas",
+    "synopsis": "Rubião, professor do interior de Minas Gerais, herda uma fortuna e a companhia de um cão ao cuidar do velho amigo Quincas Borba, um filósofo excêntrico. Ao se mudar para o Rio de Janeiro, descobre um mundo de sociedade, negócios e bajulação, em que quase todo gesto esconde algum interesse.",
+    "themes": ["ambição e ilusão social", "filosofia e sátira", "bajulação e interesse", "loucura e razão"],
+    "narrator": "Terceira pessoa, com um narrador que comenta, ironiza e dialoga com o leitor.",
+    "setting": "Barbacena, em Minas Gerais, e o Rio de Janeiro do fim do século XIX",
+    "whyRead": "Uma das sátiras mais afiadas de Machado sobre dinheiro e vaidade, construída em torno de uma filosofia que se apresenta como sabedoria. Retrata a sociedade carioca com um humor que incomoda.",
+    "readingTip": "Acompanhe a filosofia de Quincas Borba como se fosse uma teoria séria. A graça e a crítica estão justamente em levá-la ao pé da letra.",
+    "difficulty": "Desafiadora"
+  },
+  {
+    "workID": "helena",
+    "synopsis": "Depois da morte do conselheiro Vale, uma jovem chamada Helena passa a viver na casa da família do conselheiro, onde é recebida com cautela e curiosidade. Sua presença mexe com as certezas de quem convive com ela, sobretudo de Estácio, e expõe as regras de herança, posição e aparência da sociedade fluminense.",
+    "themes": ["família e herança", "posição social e aparências", "amor e dever", "moral de costumes"],
+    "narrator": "Terceira pessoa, de tom sereno e observador, com comentários do narrador sobre os costumes da época.",
+    "setting": "Corte do Rio de Janeiro no Segundo Reinado, com cenas no Andaraí",
+    "whyRead": "Um romance de costumes mais sereno que muitas obras posteriores de Machado, com personagens que se revelam aos poucos. É uma boa porta de entrada para os romances longos do autor.",
+    "readingTip": "Repare em como visitas, cartas e conversas de salão substituem a ação. É ali que os personagens negociam o que sentem.",
+    "difficulty": "Fácil"
+  },
+  {
+    "workID": "iaia",
+    "synopsis": "Luís Garcia, funcionário público da Corte, mantém uma relação de confiança e favores com Valéria, senhora que o procura em busca de conselhos. Entre a menina conhecida como Iaiá e a jovem Estela, ele se vê dividido entre dever, gratidão e sentimento, num cenário de hierarquias sociais bem marcadas.",
+    "themes": ["classe e favor", "dever e afeto", "dependência social", "escolhas afetivas"],
+    "narrator": "Terceira pessoa, com foco em Luís Garcia e um narrador que observa a sociedade carioca com ironia.",
+    "setting": "Rio de Janeiro do Segundo Reinado, nos anos 1860, entre o centro e os arredores da cidade",
+    "whyRead": "Um Machado mais íntimo e psicológico, que retrata a dependência social e o peso do favor sem abrir mão da ironia. Vale a leitura para quem quer ver o autor observando sentimentos em situações cotidianas.",
+    "readingTip": "Observe como cada decisão de Luís é medida contra a posição social que ele ocupa. Boa parte do drama nasce do que ele pode ou não pode oferecer.",
+    "difficulty": "Média"
+  },
+  {
+    "workID": "esau",
+    "synopsis": "Pedro e Paulo são gêmeos que vivem uma rivalidade constante desde a infância, sob o olhar da mãe, Natividade. Enquanto o Rio de Janeiro muda de regime político, a disputa se estende aos amores, às carreiras e às ideias, e leva os irmãos a caminhos opostos.",
+    "themes": ["rivalidade fraterna", "política e República", "destino e presságio", "identidade e mudança"],
+    "narrator": "Terceira pessoa, com um narrador que comenta a cidade e interrompe a história com observações irônicas.",
+    "setting": "Rio de Janeiro, da Monarquia à Proclamação da República, entre as décadas de 1870 e 1890",
+    "whyRead": "Um romance denso sobre a fronteira entre dois regimes, em que a rivalidade entre irmãos funciona como metáfora da política brasileira. Recompensa quem lê com calma.",
+    "readingTip": "Acompanhe as referências políticas e as datas que aparecem à margem da história familiar. A crítica ao momento histórico corre por dentro dos afetos dos personagens.",
+    "difficulty": "Desafiadora"
+  },
+  {
+    "workID": "memorial",
+    "synopsis": "O conselheiro Aires, diplomata aposentado, registra num diário os dias que passa entre visitas, conversas e pequenas cerimônias de amizade no Rio de Janeiro. O casal Fidélia e Tristão ocupa boa parte de suas reflexões sobre a velhice, o tempo e a afeição.",
+    "themes": ["velhice e passagem do tempo", "amizade e afeto", "memória e diário", "fim do Império ao fundo"],
+    "narrator": "Primeira pessoa, em forma de diário; um observador discreto, reflexivo e atento aos detalhes.",
+    "setting": "Rio de Janeiro, entre 1888 e 1889, em casas de Botafogo, Flamengo e arredores",
+    "whyRead": "O último romance de Machado é uma obra contida e melancólica, em que quase nada acontece e tudo importa. É ótima para quem gosta de reflexões sobre o tempo e as relações humanas.",
+    "readingTip": "Leia com calma e sem esperar enredo tradicional. As sutilezas estão nos detalhes do dia a dia e nos silêncios do diarista.",
+    "difficulty": "Média"
+  },
+  {
+    "workID": "casa-velha",
+    "synopsis": "Um cônego idoso relembra, em tom de confidência, o tempo em que escrevia uma obra sobre o reinado de D. Pedro I e frequentava uma casa antiga da cidade, cheia de papéis de um ex-ministro. A narrativa mistura a história política com a vida privada de quem a conta.",
+    "themes": ["memória e relato", "política e vaidade intelectual", "religião e vocação", "afetos discretos"],
+    "narrator": "Primeira pessoa; um cônego idoso que narra a própria juventude com tom confessional e autojustificativo.",
+    "setting": "Rio de Janeiro por volta de 1839, no período regencial, relembrado anos depois",
+    "whyRead": "Uma narrativa menos conhecida de Machado, em que a história do país e as pequenas histórias de uma casa antiga da corte se misturam. Ótima para quem gosta de narradores que falam de si mesmos.",
+    "readingTip": "Repare em quem conta a história e no que ele quer justificar. O relato fala tanto do cônego quanto dos fatos que ele narra.",
+    "difficulty": "Média"
+  },
+  {
+    "workID": "ressurreicao",
+    "synopsis": "Félix, um médico cético em matéria de amor, passa a ser observado por amigos e pela mulher que desperta nele uma atração inesperada. Entre salões, jantares e conversas de sociedade, o romance se desenrola com ironia e delicadeza.",
+    "themes": ["amor e ceticismo", "sociedade e salões", "ironia romântica", "leitura e romances"],
+    "narrator": "Terceira pessoa, com um narrador irônico que comenta o comportamento amoroso dos personagens.",
+    "setting": "Rio de Janeiro dos anos 1860, com chácaras e bairros como Laranjeiras e Catumbi",
+    "whyRead": "O primeiro romance de Machado, com uma ironia e uma leveza que já anunciam o autor maduro. É uma boa maneira de ver como ele começa a trabalhar o amor e a vaidade.",
+    "readingTip": "Observe as frases em que o narrador desmente os próprios personagens. É ali que a ironia se revela com mais força.",
+    "difficulty": "Média"
+  },
+  {
+    "workID": "mao-e-luva",
+    "synopsis": "Uma moça da sociedade fluminense, cercada de pretendentes e de conselhos de família, precisa decidir entre o interesse e o sentimento. A história acompanha a movimentação de casamentos, visitas e cálculos sociais que cercam a escolha.",
+    "themes": ["casamento e interesse", "afeto verdadeiro", "sociedade fluminense", "aparência e costume"],
+    "narrator": "Terceira pessoa, com um narrador que comenta as conveniências de salão em tom de comédia.",
+    "setting": "Rio de Janeiro dos anos 1870, com a sociedade da Corte e os bairros de Botafogo",
+    "whyRead": "Uma comédia de costumes leve e bem-humorada sobre casamento e conveniência. Mostra como o autor transforma situações domésticas em observação social.",
+    "readingTip": "Observe as conversas de família e as cartas. Boa parte das decisões é tomada entre palavras, não em gestos.",
+    "difficulty": "Fácil"
+  },
+  {
+    "workID": "cartomante",
+    "synopsis": "Rita, mulher casada, mantém um relacionamento com Camilo e, confiante nas previsões, consulta uma cartomante antes de um encontro arriscado. Entre as cartas e o acaso, o conto explora a fé nos sinais e a dificuldade de controlar o próprio destino.",
+    "themes": ["superstição e fé", "ironia do destino", "amor e traição", "ceticismo"],
+    "narrator": "Terceira pessoa, com um narrador que comenta com ironia as crenças das personagens.",
+    "setting": "Rio de Janeiro, no fim dos anos 1860",
+    "whyRead": "Um dos contos mais conhecidos de Machado, curto e com um desfecho marcante. Cabe numa tarde de leitura e mostra o autor em plena forma.",
+    "readingTip": "Preste atenção à referência a Hamlet logo no início. Ela antecipa o tom do conto e a discussão sobre o que se pode ou não saber.",
+    "difficulty": "Fácil"
+  },
+  {
+    "workID": "espelho",
+    "synopsis": "Numa noite de conversas entre amigos, um homem chamado Jacobina relata uma experiência vivida depois de vestir o uniforme de alferes. A partir dela, propõe uma teoria sobre a existência de duas almas em cada pessoa e sobre a relação entre identidade e papel social.",
+    "themes": ["identidade e papel social", "vaidade e aparência", "teoria da alma", "razão e loucura"],
+    "narrator": "Primeira pessoa dentro de um relato de outro narrador: Jacobina conta a própria história a um grupo de amigos.",
+    "setting": "Rio de Janeiro do século XIX, numa casa do morro de Santa Teresa",
+    "whyRead": "Um conto curto e provocador, em que a filosofia e a sátira social se misturam. É ótimo para pensar o quanto somos aquilo que os outros veem em nós.",
+    "readingTip": "Repare na distância entre a teoria que Jacobina expõe e o caso que ele conta. A graça do conto está nessa contradição.",
+    "difficulty": "Média"
+  },
+  {
+    "workID": "pai-contra-mae",
+    "synopsis": "Cândido Neves, um homem pobre que vive de bicos, aceita o ofício de capturar escravos fugidos para receber recompensas. Em torno dele, o conto mostra como a escravidão e a pobreza forçam escolhas impossíveis entre a família e a sobrevivência.",
+    "themes": ["escravidão", "pobreza e sobrevivência", "dilemas morais", "crueldade social"],
+    "narrator": "Terceira pessoa, com um narrador que descreve de forma direta as práticas da escravidão, sem romantizá-las.",
+    "setting": "Rio de Janeiro, por volta de meados do século XIX, no tempo da escravidão urbana",
+    "whyRead": "Um dos contos mais duros de Machado sobre a escravidão, escrito sem idealização. Mostra como a crítica social pode aparecer com ironia e sem concessões.",
+    "readingTip": "Repare nos detalhes dos anúncios, dos aparelhos de castigo e nas palavras usadas. A frieza da linguagem faz parte da denúncia.",
+    "difficulty": "Média"
+  },
+  {
+    "workID": "teoria-medalhao",
+    "synopsis": "No dia em que o filho completa vinte e um anos, um pai lhe dá conselhos sobre como conquistar prestígio sem esforço real: tornar-se um medalhão, alguém respeitado pela aparência de seriedade. O conto é um diálogo entre os dois, e cada conselho expõe a hipocrisia da vida social.",
+    "themes": ["conformismo e prestígio", "aparência e hipocrisia", "ironia", "pais e filhos"],
+    "narrator": "Diálogo entre pai e filho, sem narrador intermediário; a ironia vem da fala do pai.",
+    "setting": "Uma casa urbana do século XIX, numa conversa de família na noite do aniversário do filho",
+    "whyRead": "Um dos textos mais divertidos de Machado: curto, afiado e ainda atual na crítica à busca por aparência de sucesso.",
+    "readingTip": "Em vários trechos, o que o pai aconselha revela justamente o que ele critica. Procure essas inversões, porque é nelas que mora o humor.",
+    "difficulty": "Média"
+  },
+  {
+    "workID": "causa-secreta",
+    "synopsis": "Um médico, um casal e um terceiro personagem se encontram em situações aparentemente banais, e o narrador avisa que vai contar a história sem rodeios. O conto recua à origem das relações entre eles e mostra como um sentimento de posse e vaidade pode ganhar contornos cruéis.",
+    "themes": ["crueldade e prazer", "vaidade e ressentimento", "desejo reprimido", "amizade"],
+    "narrator": "Terceira pessoa, com um narrador que se apresenta como quem conta fatos já encerrados e comenta as personagens.",
+    "setting": "Rio de Janeiro dos anos 1860, entre o bairro do Catumbi e a Santa Casa",
+    "whyRead": "Um dos contos mais inquietantes de Machado, curto e sombrio. Mostra a crueldade silenciosa de quem se alimenta do sofrimento alheio.",
+    "readingTip": "Observe como o narrador conta a história de fora e o que ele sugere sobre o que cada personagem sente de fato.",
+    "difficulty": "Média"
+  },
+  {
+    "workID": "homem-celebre",
+    "synopsis": "Pestana é um compositor famoso por suas polcas, mas sonha com obras mais sérias e dignas de reconhecimento. Entre o sucesso popular e a ambição artística, ele vive o conflito entre o que o público aplaude e o que julga importante.",
+    "themes": ["arte e sucesso popular", "vaidade e ambição", "criador e público", "frustração"],
+    "narrator": "Terceira pessoa, com um narrador que observa Pestana de perto e comenta a vida social da cidade.",
+    "setting": "Rio de Janeiro de meados dos anos 1870, em saraus e festas de sociedade",
+    "whyRead": "Um conto curto sobre a diferença entre ser admirado e ser reconhecido, com humor e uma melancolia discreta. Ótimo para quem se interessa por arte e fama.",
+    "readingTip": "Repare nos momentos em que Pestana cede aos pedidos do público e como o conto constrói a frustração aos poucos.",
+    "difficulty": "Fácil"
+  },
+  {
+    "workID": "uns-bracos",
+    "synopsis": "Inácio, um rapaz de quinze anos que trabalha como escrevente de um solicitador no Rio de 1870, se encanta por D. Severina, companheira do patrão. O desejo silencioso e a timidez de um jovem que não sabe lidar com o que sente ocupam o centro do conto.",
+    "themes": ["desejo e silêncio", "juventude e ilusão", "convenções sociais", "memória e sonho"],
+    "narrator": "Terceira pessoa, com um narrador que acompanha Inácio por dentro e comenta sua ingenuidade.",
+    "setting": "Rio de Janeiro, na Rua da Lapa, em 1870",
+    "whyRead": "Um conto delicado sobre o primeiro desejo, em que quase nada é dito e quase tudo se sente. Dura pouco e fica na memória.",
+    "readingTip": "Repare nos gestos e nos objetos da cena, como o xale e a mesa. Eles carregam a tensão do conto sem precisar de explicações.",
+    "difficulty": "Fácil"
+  },
+  {
+    "workID": "igreja-do-diabo",
+    "synopsis": "O Diabo decide fundar uma igreja própria, com missas, credo e ritual, para disputar as almas com as religiões já existentes. Ele apresenta o plano a Deus, e a sátira acompanha a ideia de corromper o mundo por caminhos suaves e aparentemente respeitáveis.",
+    "themes": ["sátira religiosa", "hipocrisia e moral", "fé e poder", "ironia"],
+    "narrator": "Terceira pessoa, com um narrador irônico que relata os diálogos entre Deus e o Diabo.",
+    "setting": "Cenário alegórico entre o céu e a terra, sem tempo ou lugar determinados",
+    "whyRead": "Um conto curto e cheio de humor, em que a sátira religiosa cabe em poucas páginas. Ótimo para ver a ironia de Machado em estado puro.",
+    "readingTip": "Preste atenção aos diálogos entre Deus e o Diabo. É neles que a ironia se concentra.",
+    "difficulty": "Fácil"
+  },
+  {
+    "workID": "enfermeiro",
+    "synopsis": "Um homem de meia-idade, que vivia de copiar textos de teologia, aceita um emprego como enfermeiro de um coronel doente e temido por todos. Já perto do fim da vida, ele escreve um relato sobre aquele período e sobre a culpa que carrega desde então.",
+    "themes": ["culpa e confissão", "moral ambígua", "poder e dependência", "convenções religiosas"],
+    "narrator": "Primeira pessoa, em forma de relato confessional escrito para um destinatário.",
+    "setting": "Uma vila do interior fluminense, em 1860, com lembranças da Corte",
+    "whyRead": "Um conto de tom sombrio sobre culpa e moral ambígua, narrado com a voz de quem tenta se justificar. Curto, mas com muito para discutir.",
+    "readingTip": "Leia a narração como uma confissão. Observe o que o narrador omite e o que ele apresenta como simples deveres.",
+    "difficulty": "Média"
+  },
+  {
+    "workID": "conego",
+    "synopsis": "Um cônego, mergulhado em seus livros, tenta compor um sermão e se vê envolvido por palavras que parecem buscar sozinhas o par certo. Entre a fé e a literatura, o narrador brinca com o próprio ofício de escrever e com a arte de dizer sem dizer.",
+    "themes": ["estilo e linguagem", "metalinguagem", "ironia", "fé e literatura"],
+    "narrator": "Primeira pessoa; o narrador se dirige ao leitor e comenta a própria escrita.",
+    "setting": "Rio de Janeiro do século XIX, no bairro da Gamboa",
+    "whyRead": "Um texto curtíssimo e divertido, em que Machado ironiza a própria arte de escrever. Ótimo para quem gosta de metalinguagem.",
+    "readingTip": "Acompanhe o movimento das palavras no texto. O humor está no modo como o narrador trata substantivos e adjetivos como se fossem personagens.",
+    "difficulty": "Média"
+  },
+  {
+    "workID": "entre-santos",
+    "synopsis": "Um padre, certa noite, percebe uma luz estranha por trás das portas de sua igreja e entra para ver o que acontece. O que encontra é uma reunião inesperada de santos, que conversam sobre a vida terrena e suas vaidades com muito humor.",
+    "themes": ["fé e vaidade", "sátira religiosa", "sonho e realidade", "humor"],
+    "narrator": "Primeira pessoa; um padre idoso conta, em tom de anedota, uma aventura que diz ter vivido.",
+    "setting": "Rio de Janeiro do século XIX, na igreja de São Francisco de Paula",
+    "whyRead": "Um conto curto e bem-humorado, que mistura sonho, sátira e religião com leveza.",
+    "readingTip": "Fique atento à ironia do narrador, que conta a história como se fosse um caso real, e ao desfecho, que pode mudar a leitura de tudo o que veio antes.",
+    "difficulty": "Fácil"
+  },
+  {
+    "workID": "o-lapso",
+    "synopsis": "Um médico holandês, de grande saber e modéstia, se instala no Rio de Janeiro do fim do século XVIII. Ali conhece um suposto vereador endividado, querido pela cidade apesar das dívidas, e a história se ocupa do estranho desencontro entre os credores e o homem que nunca paga.",
+    "themes": ["dívida e moral", "ironia social", "saber e ciência", "reputação"],
+    "narrator": "Terceira pessoa, com voz irônica e digressiva que se dirige ao leitor.",
+    "setting": "Rio de Janeiro de 1768, sob o governo do Conde de Azambuja",
+    "whyRead": "Um conto ágil e cheio de humor sobre dívidas, reputação e a indulgência da cidade. Ótimo para quem gosta de histórias curtas de costumes.",
+    "readingTip": "Repare nas listas de credores e nas expressões de cortesia. A sátira mora nas formas polidas com que todos evitam tocar no assunto.",
+    "difficulty": "Média"
+  },
+  {
+    "workID": "dona-benedita",
+    "synopsis": "Em 1869, uma senhora de idade incerta reúne família e amigos para o jantar do seu aniversário, e a conversa gira em torno dos anos que ela aparenta ter. O conto acompanha D. Benedita entre convenções sociais, casamento e sonhos, com um toque de fantasia.",
+    "themes": ["convenções sociais", "idade e aparência", "casamento", "fantasia e sonho"],
+    "narrator": "Terceira pessoa, com um narrador irônico que comenta os costumes da sociedade carioca.",
+    "setting": "Rio de Janeiro de 1869, com cenas no Andaraí",
+    "whyRead": "Um conto de costumes com humor e fina ironia. Mostra como Machado trata a idade das mulheres e as expectativas sobre o casamento na sociedade de sua época.",
+    "readingTip": "Repare nos comentários sobre idade e pretendentes. A graça está em tudo o que todos fingem não saber.",
+    "difficulty": "Média"
+  },
+  {
+    "workID": "cantiga-de-esponsais",
+    "synopsis": "Na igreja do Carmo, em 1813, o velho mestre Romão rege uma missa cantada e busca, há anos, uma melodia que não consegue completar. Um som inesperado vindo da plateia, em meio à festa, desperta sua atenção.",
+    "themes": ["arte e inspiração", "música e cotidiano", "amor e casamento", "ofício e reconhecimento"],
+    "narrator": "Terceira pessoa, com um narrador que apresenta o mestre com carinho e ironia suave.",
+    "setting": "Rio de Janeiro do início do século XIX, na igreja do Carmo, em 1813",
+    "whyRead": "Um conto breve e delicado sobre arte e imprevisto, ambientado numa festa religiosa do Rio de Janeiro antigo.",
+    "readingTip": "Observe as descrições da festa e da orquestra. O conto se constrói como um quadro antes de chegar ao detalhe que o move.",
+    "difficulty": "Fácil"
+  },
+  {
+    "workID": "alienista",
+    "synopsis": "Em Itaguaí, vila do interior, o médico Simão Bacamarte, orgulhoso de seus estudos, funda um hospital para pesquisar e tratar a loucura. A cada nova internação, a fronteira entre sanidade e doença fica mais difícil de traçar, e a ciência se mistura com a vaidade e o poder.",
+    "themes": ["ciência e poder", "normalidade e loucura", "sátira política", "vaidade intelectual"],
+    "narrator": "Terceira pessoa, com um narrador irônico que apresenta o médico com distância e comenta a vila e seus habitantes.",
+    "setting": "Itaguaí, vila fictícia do interior do Brasil, em um passado impreciso",
+    "whyRead": "Uma das obras mais famosas de Machado, sátira curta e afiada sobre ciência, poder e normalidade. É uma excelente porta de entrada para o autor.",
+    "readingTip": "Repare nas mudanças de critério do médico. Cada nova regra revela como o saber pode servir a interesses que nada têm de científicos.",
+    "difficulty": "Fácil"
+  },
+  {
+    "workID": "noite-de-almirante",
+    "synopsis": "Deolindo, marinheiro conhecido pelo apelido de Venta-Grande, volta à terra depois de uma longa viagem e pensa no encontro com Genoveva, a mulher que deixou para trás. A expectativa de uma noite de festa se mistura a ciúme, juramentos e à dificuldade de cumprir promessas.",
+    "themes": ["juramento e fidelidade", "ciúme", "fanfarronice masculina", "linguagem popular"],
+    "narrator": "Terceira pessoa, com um narrador que acompanha Deolindo e os colegas de bordo.",
+    "setting": "Rio de Janeiro de 1883, entre o Arsenal de Marinha e as ruas da Gamboa",
+    "whyRead": "Um conto rápido e bem-humorado sobre orgulho, mentira e a vida popular carioca dos marinheiros.",
+    "readingTip": "Repare nas falas dos marujos e na forma como cada um se vangloria. O humor vem da distância entre o que se conta e o que acontece.",
+    "difficulty": "Fácil"
+  },
+  {
+    "workID": "miss-dollar",
+    "synopsis": "Miss Dollar, uma cadelinha de estimação, torna-se o centro de uma sequência de acontecimentos que cruzam a vida de moças, rapazes e famílias da Corte. O narrador brinca com a própria arte de contar e apresenta a cachorra como se ela fosse uma heroína de romance.",
+    "themes": ["ironia romântica", "sociedade carioca", "convenções do romance", "metaliteratura"],
+    "narrator": "Narrador em tom de conversa com o leitor, que brinca com as convenções do romance e antecipa expectativas.",
+    "setting": "Rio de Janeiro de 1869, com salões, teatros e ruas do centro",
+    "whyRead": "Um conto leve e cheio de humor, em que a sátira ao romance sentimental se mistura a retratos da vida carioca.",
+    "readingTip": "Repare no modo como o narrador avisa o leitor sobre o que vai ler. Boa parte da graça está nas expectativas que ele desfaz.",
+    "difficulty": "Média"
+  },
+  {
+    "workID": "capitulo-dos-chapeus",
+    "synopsis": "Em uma manhã de abril de 1879, Marianna pede ao marido, o advogado Conrado Seabra, que deixe de usar um chapéu de estimação na cidade. Dessa contrariedade doméstica nasce uma longa disputa de gostos, zangas e hipocrisias, que mostra como a vida conjugal se faz de pequenos detalhes.",
+    "themes": ["vida conjugal e ironia", "hábitos e costumes", "aparência e hipocrisia", "vaidade"],
+    "narrator": "Terceira pessoa, com um narrador que comenta a casa, as conversas e as aparências com humor.",
+    "setting": "Rio de Janeiro de 1879, entre a casa do casal e as ruas do centro",
+    "whyRead": "Um conto de humor fino sobre um casal e um chapéu, com a ironia que Machado usa para falar da vida doméstica.",
+    "readingTip": "Observe como cada pedido de Marianna cresce de tamanho. A comédia está na desproporção entre o motivo e a reação.",
+    "difficulty": "Média"
+  },
+  {
+    "workID": "segredo-do-bonzo",
+    "synopsis": "O narrador apresenta, como se fosse um relato de viagem antigo, a história de um bonzo japonês que anuncia descobertas e remédios engenhosos diante do povo. O texto é uma sátira ao charlatanismo, escrita em forma de crônica de viagens.",
+    "themes": ["charlatanismo", "ciência e farsa", "sátira de viagens", "credulidade pública"],
+    "narrator": "Primeira pessoa que finge ser cronista de viagens, com notas que revelam a brincadeira.",
+    "setting": "Japão do século XVI, na cidade fictícia de Fucheo, num relato em forma de crônica de viagem",
+    "whyRead": "Um divertimento raro de Machado: uma falsa crônica de viagem que desmonta o charlatanismo com humor.",
+    "readingTip": "Repare nas notas finais do narrador. Elas revelam a brincadeira e explicam por que o texto imita um relato antigo.",
+    "difficulty": "Média"
+  },
+  {
+    "workID": "serenissima-republica",
+    "synopsis": "Um cientista apresenta, em tom solene, uma descoberta sobre a vida social de insetos e aranhas, que ele diz ter lições para as sociedades humanas. Na forma de discurso, a ciência vai se transformando em sátira das eleições e da política.",
+    "themes": ["sátira política", "eleições e representação", "ciência e vaidade", "alegoria"],
+    "narrator": "Primeira pessoa, em discurso dirigido a uma plateia de senhores e autoridades.",
+    "setting": "Rio de Janeiro do fim do século XIX, em discurso numa sessão de sociedade científica",
+    "whyRead": "Uma sátira curta e de humor sofisticado, em que a fala solene do cientista vai se desmontando aos poucos.",
+    "readingTip": "Leia o texto como alegoria: cada imagem de insetos corresponde a algo da política do tempo, e o humor depende de perceber essa chave.",
+    "difficulty": "Média"
+  }
+]

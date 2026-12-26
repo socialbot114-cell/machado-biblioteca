@@ -14,6 +14,7 @@ Credenciais (variáveis de ambiente, nunca em arquivo do repositório):
 import argparse
 import json
 import os
+import plistlib
 import sys
 import time
 import urllib.error
@@ -112,6 +113,15 @@ def inspect(version, build):
 
 def prepare(version, build, whats_new, wait_minutes):
     found = wait_valid(version, build, wait_minutes)
+    if found["attributes"].get("usesNonExemptEncryption") is None:
+        with open("iosApp/Info.plist", "rb") as fh:
+            declared = plistlib.load(fh).get("ITSAppUsesNonExemptEncryption")
+        if declared is None:
+            raise SystemExit("Declare ITSAppUsesNonExemptEncryption no Info.plist.")
+        call("PATCH", f"/v1/builds/{found['id']}", {"data": {
+            "type": "builds", "id": found["id"],
+            "attributes": {"usesNonExemptEncryption": bool(declared)}}})
+        print(f"usesNonExemptEncryption={bool(declared)} gravado (igual ao Info.plist)")
     existing = find_version(version)
     if existing is None:
         print(f"Criando a versão {version}")
@@ -144,7 +154,9 @@ def submit(version_id):
     others = active_submissions()
     if others:
         raise SystemExit("Outra revisão está ativa: " + ", ".join(s["id"] for s in others))
-    sub = call("POST", "/v1/reviewSubmissions", {"data": {
+    drafts = call("GET", f"/v1/apps/{APP_ID}/reviewSubmissions", query={
+        "filter[platform]": "IOS", "filter[state]": "READY_FOR_REVIEW", "limit": 5})["data"]
+    sub = drafts[0] if drafts else call("POST", "/v1/reviewSubmissions", {"data": {
         "type": "reviewSubmissions", "attributes": {"platform": "IOS"},
         "relationships": {"app": {"data": {"type": "apps", "id": APP_ID}}}}})["data"]
     call("POST", "/v1/reviewSubmissionItems", {"data": {

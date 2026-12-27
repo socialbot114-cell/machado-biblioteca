@@ -47,6 +47,9 @@ interface LibraryDao {
     @Query("DELETE FROM chapters WHERE workId = :workId")
     suspend fun deleteChaptersForWork(workId: String)
 
+    @Query("DELETE FROM chapter_progress WHERE workId = :workId")
+    suspend fun deleteProgressForWork(workId: String)
+
     @Insert(onConflict = OnConflictStrategy.REPLACE)
     suspend fun upsertProgress(entity: ChapterProgressEntity)
 

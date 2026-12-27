@@ -3,6 +3,7 @@ package br.com.machadodeassis.biblioteca.db
 import android.content.Context
 import androidx.datastore.preferences.core.booleanPreferencesKey
 import androidx.datastore.preferences.core.edit
+import androidx.datastore.preferences.core.intPreferencesKey
 import androidx.datastore.preferences.preferencesDataStore
 import androidx.room.withTransaction
 import kotlinx.coroutines.Dispatchers
@@ -16,10 +17,25 @@ private val Context.seedStore by preferencesDataStore("machado_seed")
 
 class Seeder(private val context: Context, private val db: MachadoDatabase) {
 
+    companion object {
+        /** Versão do conteúdo em assets/texts. Incremente sempre que os assets mudarem. */
+        const val CONTENT_VERSION = 3
+
+        /** Obras cujos capítulos mudaram de índice (ids reais de index.json). Só o progresso destas é apagado. */
+        private val PROGRESS_RESET_WORK_IDS = setOf(
+            "dom", "quincas", "esau", "memorial", "brascubas",
+            "casa-velha", "mao-e-luva", "miss-dollar", "ressurreicao"
+        )
+    }
+
     suspend fun seedIfNeeded(onProgress: (Int, Int) -> Unit = { _, _ -> }): Boolean = withContext(Dispatchers.IO) {
-        val key = booleanPreferencesKey("seeded_v2")
-        val done = context.seedStore.data.first()[key] ?: false
-        if (done && db.dao().workCount() > 0) return@withContext true
+        val versionKey = intPreferencesKey("content_version")
+        val legacyKey = booleanPreferencesKey("seeded_v2")
+        val prefs = context.seedStore.data.first()
+        // Instalações anteriores só gravaram seeded_v2 = true, que equivale ao conteúdo versão 2.
+        val savedVersion = prefs[versionKey] ?: if (prefs[legacyKey] == true) 2 else 0
+        val outdated = savedVersion < CONTENT_VERSION
+        if (!outdated && db.dao().workCount() > 0) return@withContext true
 
         val indexJson = readGzipJson("texts/index.json.gzdata") ?: return@withContext false
         val array = JSONObject("{\"items\":$indexJson}").getJSONArray("items")
@@ -46,7 +62,14 @@ class Seeder(private val context: Context, private val db: MachadoDatabase) {
         }
 
         if (imported == total && total > 0) {
-            context.seedStore.edit { it[key] = true }
+            if (outdated) {
+                // Só após reimportação completa: os capítulos das obras afetadas foram reindexados.
+                // Em importação parcial nada é apagado, para não perder progresso a cada abertura.
+                db.withTransaction {
+                    PROGRESS_RESET_WORK_IDS.forEach { db.dao().deleteProgressForWork(it) }
+                }
+            }
+            context.seedStore.edit { it[versionKey] = CONTENT_VERSION }
             true
         } else {
             false

@@ -4,7 +4,7 @@ Ultima atualizacao: 2026-12-26
 
 ## Objetivo
 
-Publicar a versao iOS do aplicativo Biblioteca Machado de Assis na App Store. As versoes 1.0, 1.1 e 1.5.0 estao publicadas (`READY_FOR_SALE`) e a 1.6.0 (build 26) esta em revisao. O Android permanece no mesmo repositorio.
+Publicar a versao iOS do aplicativo Biblioteca Machado de Assis na App Store. As versoes 1.0, 1.1, 1.5.0 e 1.6.0 (build 26) estao publicadas (`READY_FOR_SALE`). A 1.6.0 foi aprovada e entrou no ar em 2026-12-26 (confirmado em itunes.apple.com/lookup, pais br). O Android permanece no mesmo repositorio.
 
 ## Repositorio e site
 
@@ -19,8 +19,8 @@ Publicar a versao iOS do aplicativo Biblioteca Machado de Assis na App Store. As
 - App ID correto: `6810760794`
 - Bundle ID correto: `br.com.machadodeassis.biblioteca`
 - Versoes:
-  - `1.0`, `1.1` e `1.5.0`: `READY_FOR_SALE`.
-  - `1.6.0` (build `26`): `WAITING_FOR_REVIEW`, enviada para revisao. Liberacao automatica apos aprovacao (`releaseType` = `AFTER_APPROVAL`).
+  - `1.0`, `1.1`, `1.5.0` e `1.6.0`: `READY_FOR_SALE`.
+  - `1.6.0` (build `26`): enviada para revisão e aprovada; no ar desde 2026-12-26.
 - App Store version ID `208f4bd0-92bf-4c36-a87a-1b377e4c2446`: era o ID da versao 1.5.0 quando este arquivo foi escrito; estado atual e ID da 1.6.0 não verificados.
 - Localizacao: `pt-BR`
 - Localizacao ID: `50053ba3-a928-469d-932b-77cda8f7f1e4` (não verificado nesta atualizacao)
@@ -34,7 +34,7 @@ Existe uma segunda app incorreta, criada durante os testes:
 
 ## Build iOS
 
-- Build em revisao: `1.6.0 (26)` na app `6810760794`.
+- Build publicado: `1.6.0 (26)` na app `6810760794`.
 - Build da 1.5.0 publicada: `25` (commit `3ed870b`). A tentativa de enviar a 1.5.0 com build `26` foi recusada pela Apple (erros 90186/90062: a versão 1.5.0 já estava publicada), por isso o build `26` passou a ser da 1.6.0.
 - Versao e build ficam em `iosApp/project.yml` (`MARKETING_VERSION` = `1.6.0`, `CURRENT_PROJECT_VERSION` = `26`) e em `env` de `.github/workflows/ios-release.yml` (`APP_VERSION`, `APP_BUILD`). Mantenha os dois iguais e aumente o build a cada envio.
 - O workflow `ios-release.yml` roda os testes XCTest, gera archive assinado, exporta IPA, confere versao e build no app e envia ao TestFlight.
@@ -130,7 +130,7 @@ Consulte `docs/GITHUB_ACTIONS.md` para os nomes dos secrets necessários.
 
 ## Atualização 1.6.0
 
-- Versao 1.6.0 (build 26) enviada para revisao: `WAITING_FOR_REVIEW`.
+- Versao 1.6.0 (build 26) aprovada e publicada em 2026-12-26.
 - Universo Machado ampliado: 107 personagens (58 de romances e 49 de contos), guias de 30 obras, 8 percursos de leitura e mundo machadiano com 30 eventos de linha do tempo, 12 lugares e 15 temas.
 - Conteudo do Universo em JSON data-driven em `iosApp/Resources/Universe/`, carregado por `UniverseContent.load()`.
 - Correcao do capitulo "Indice" duplicado e da ordem de capitulos em 9 obras.
